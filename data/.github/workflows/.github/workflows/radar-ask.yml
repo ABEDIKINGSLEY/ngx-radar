@@ -1,0 +1,55 @@
+name: NGX Radar requests
+
+on:
+  schedule:
+    - cron: "*/15 6-21 * * *"   # every 15 minutes, 07:00-22:45 Lagos: answer /analyse messages in Telegram
+  workflow_dispatch:
+    inputs:
+      symbols:
+        description: "Stocks to analyse now (e.g. ZENITHBANK, MTNN). Leave empty to just check Telegram."
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ngx-radar-requests
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Answer requests
+        timeout-minutes: 20
+        env:
+          NGN_API_KEY: ${{ secrets.NGN_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SYMBOLS: ${{ inputs.symbols }}
+        run: |
+          if [ -n "$SYMBOLS" ]; then python analyse.py now; else python analyse.py listen; fi
+
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "ngx-radar-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A data
+          if ! git diff --cached --quiet; then
+            git commit -m "NGX Radar requests $(date -u +%F)"
+            for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
+          fi
