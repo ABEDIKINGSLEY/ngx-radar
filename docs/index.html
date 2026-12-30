@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NGX Radar by Abedi Kingsley</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%226%22 fill=%22%231E3A2F%22/%3E%3Cpath d=%22M6 22l6-7 5 4 9-10%22 stroke=%22%23D6A84E%22 stroke-width=%223%22 fill=%22none%22/%3E%3C/svg%3E">
+<meta name="description" content="Educational NGX screener: 52-week ranges, trends, RSI and moving averages for Nigerian stocks. Updated every trading day.">
+<style>
+:root{--ink:#1E3A2F;--bg:#F4EFE6;--card:#fff;--muted:#6E6A60;--line:#E4DDD0;--gold:#B8873B;--blue:#2F6FA3;--terra:#C2553D;--up:#1F7A52;--down:#B23A2E}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);font-size:15px}
+header{background:var(--ink);color:#F3EDE2;padding:18px 20px 14px}
+header h1{margin:0;font-family:Georgia,"Times New Roman",serif;font-size:26px;font-weight:700}
+header .sub{font-size:13px;opacity:.85;margin-top:4px}
+.asi{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px;font-size:14px}.asi b{font-size:18px}
+.wrap{max-width:1180px;margin:0 auto;padding:14px}
+.note{background:#FFF8EC;border-left:4px solid var(--gold);padding:9px 12px;font-size:13px;margin-bottom:12px;border-radius:4px}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+nav button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;border-radius:20px;cursor:pointer;font-size:14px}
+nav button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.bar input[type=search]{flex:1 1 220px;padding:10px 12px;border:1px solid var(--line);border-radius:6px;font-size:15px}
+.bar select{padding:9px;border:1px solid var(--line);border-radius:6px;background:#fff;font-size:14px}
+.btn{background:var(--ink);color:#fff;border:0;border-radius:6px;padding:10px 16px;font-size:14px;cursor:pointer}
+.count{font-size:13px;color:var(--muted);margin:4px 0 8px}
+.tbl{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;min-width:780px}
+th,td{padding:9px 10px;text-align:left;border-bottom:1px solid var(--line);font-size:14px;white-space:nowrap}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.03em;color:var(--muted);cursor:pointer;background:#FBF8F2;position:sticky;top:0}
+tbody tr{cursor:pointer}tbody tr:hover{background:#FBF6EC}
+td.num{text-align:right;font-variant-numeric:tabular-nums}th.num{text-align:right}
+.up{color:var(--up)}.down{color:var(--down)}
+.range{position:relative;width:110px;height:6px;background:#EAE4D8;border-radius:3px;display:inline-block;vertical-align:middle}
+.range i{position:absolute;top:-3px;width:4px;height:12px;border-radius:2px;background:var(--ink)}
+.tag{display:inline-block;padding:2px 8px;border-radius:10px;font-size:12px;background:#F1EADC}
+.tag.Uptrend{background:#E1F0E7}.tag.Downtrend{background:#F6E2DE}
+.muted{color:var(--muted)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px;margin-bottom:14px}
+.panel h2{margin:0 0 4px;font-family:Georgia,serif;font-size:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:12px}
+.kv{background:#FBF8F2;border-radius:6px;padding:9px 10px}.kv span{display:block;font-size:12px;color:var(--muted)}.kv b{font-size:16px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin:8px 0}.legend i{display:inline-block;width:16px;height:3px;border-radius:2px;vertical-align:middle;margin-right:5px}
+.chart{position:relative}.chart svg{width:100%;display:block}
+.tip{position:absolute;pointer-events:none;background:#fff;border:1px solid var(--line);border-radius:6px;padding:7px 9px;font-size:12px;box-shadow:0 2px 8px rgba(0,0,0,.08);display:none;white-space:nowrap}
+.sig li{margin:4px 0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px}
+.tile{border-radius:8px;padding:12px;border:2px solid var(--bg)}.tile b{display:block;font-size:15px}.tile span{font-size:13px}
+.close{float:right;background:none;border:1px solid var(--line);border-radius:6px;padding:6px 10px;cursor:pointer}
+footer{font-size:12px;color:var(--muted);padding:20px;text-align:center;line-height:1.6}
+.hidden{display:none}
+@media(max-width:600px){header h1{font-size:22px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>NGX Radar</h1>
+  <div class="sub">by Abedi Kingsley · Nigerian stocks screened after every trading day · <span id="upd">loading…</span></div>
+  <div class="asi" id="asi"></div>
+</header>
+<div class="wrap">
+  <div class="note"><b>Education and research only.</b> This page shows what the numbers say (trends, 52-week ranges, RSI, moving averages). It is not a recommendation to buy or sell. Prices are end-of-day; check with your broker before you act.</div>
+  <nav id="tabs">
+    <button data-t="screener" class="on">Screener</button>
+    <button data-t="lows">52-week lows</button>
+    <button data-t="sectors">Sectors</button>
+    <button data-t="backtest">Rule tests</button>
+    <button data-t="about">How it works</button>
+  </nav>
+
+  <section id="stock" class="hidden"></section>
+
+  <section id="screener">
+    <div class="bar">
+      <input type="search" id="q" placeholder="Search stock symbol or company, e.g. ZENITH" aria-label="Search">
+      <button class="btn" id="go">🔍 Search</button>
+      <select id="sec" aria-label="Sector"><option value="">All sectors</option></select>
+      <select id="setup" aria-label="Signal">
+        <option value="">All signals</option><option value="near">Near or at 52-week low</option><option value="high">At a 52-week high</option>
+        <option value="oversold">Oversold (RSI under 30)</option><option value="overbought">Overbought (RSI over 70)</option>
+        <option value="up">Uptrend</option><option value="down">Downtrend</option><option value="setup">Any setup</option>
+      </select>
+      <select id="tier" aria-label="Liquidity"><option value="">Any liquidity</option><option value="high">High (₦100m+ a day)</option><option value="med">Medium (₦5m–₦100m)</option><option value="low">Low (under ₦5m)</option></select>
+      <label class="muted" style="font-size:13px"><input type="checkbox" id="fund"> Fundamentals ready</label>
+      <label class="muted" style="font-size:13px"><input type="checkbox" id="liq" checked> Liquid stocks only</label>
+    </div>
+    <div class="count" id="count"></div>
+    <div class="tbl"><table><thead><tr>
+      <th data-k="s">Stock</th><th data-k="p" class="num">Price</th><th data-k="chg" class="num">Day</th>
+      <th data-k="pos">52-week range</th><th data-k="from_lo" class="num">Above low</th><th data-k="rsi" class="num">RSI</th>
+      <th data-k="trend">Trend</th><th data-k="tc" class="num" title="Chart checks passed">Chart ✓</th><th data-k="fc" class="num" title="Business checks passed">Business ✓</th><th data-k="setup">Setup</th></tr></thead><tbody id="rows"></tbody></table></div>
+  </section>
+
+  <section id="lows" class="hidden"><div class="panel"><h2>Closest to their 52-week lows</h2>
+    <p class="muted">Liquid stocks only. A low can be a bargain or a warning: the trend column shows which way the stock is still moving.</p>
+    <div class="tbl"><table><thead><tr><th>Stock</th><th class="num">Price</th><th class="num">52-wk low</th><th class="num">Above low</th><th class="num">Days since low</th><th>Trend</th><th class="num">RSI</th></tr></thead><tbody id="lowrows"></tbody></table></div></div></section>
+
+  <section id="sectors" class="hidden"><div class="panel"><h2>Sectors today</h2>
+    <p class="muted">Average day change of the stocks that traded. Green = up, red = down; deeper colour = bigger move.</p>
+    <div class="tiles" id="tiles"></div></div></section>
+
+  <section id="backtest" class="hidden"><div class="panel"><h2>Rule tests</h2>
+    <p class="muted">How three simple rules would have done on the stored history, after NGX fees, on liquid stocks, buying and selling at the next day's close. Past results don't guarantee future ones.</p>
+    <div id="bt"></div></div></section>
+
+  <section id="about" class="hidden"><div class="panel"><h2>How it works</h2>
+    <p>After every NGX trading day, NGX Radar records the closing price and volume of every listed stock and builds its own history. From that it works out:</p>
+    <ul>
+      <li><b>52-week range:</b> the highest and lowest price over the last 252 trading days, and where today's price sits in that range.</li>
+      <li><b>Moving averages (20, 50, 200 days):</b> the average closing price over each period. Price above a rising 50-day and 200-day average is labelled an <i>uptrend</i>.</li>
+      <li><b>RSI (14 days):</b> a 0–100 gauge of recent gains versus losses. Under 30 is called oversold, over 70 overbought.</li>
+      <li><b>Liquidity filter:</b> stocks trading less than <span id="liqmin"></span> a day on average, or with many no-trade days, are left out of alerts because they are hard to buy or sell.</li>
+      <li><b>Corporate actions:</b> NGX limits daily moves to ±10%, so a bigger gap usually means a bonus, split or rights issue. Those stocks are flagged instead of signalled.</li>
+      <li><b>Fees:</b> a round trip (buy then sell) costs about <span id="rt"></span> in NGX fees, commission, VAT and stamp duty, so a stock must rise that much just to break even.</li>
+    </ul>
+    <p class="muted">Data: NGN Market API. Built and maintained by Abedi Kingsley. Education and research only, not investment advice.</p></div></section>
+</div>
+<footer>NGX Radar · Education and research only, not investment advice · Data may be delayed or contain errors</footer>
+
+<script>
+let D=null,sortK="s",sortDir=1,BT=null,DEEP={};
+const $=id=>document.getElementById(id);
+const fmt=(x,d=2)=>x==null?"—":Number(x).toLocaleString("en-NG",{minimumFractionDigits:d,maximumFractionDigits:d});
+const naira=x=>x==null?"—":"₦"+fmt(x,x>=1000?0:2);
+const pct=x=>x==null?"—":(x>0?"+":"")+fmt(x,2)+"%";
+const cls=x=>x>0?"up":x<0?"down":"";
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function big(x){if(x==null)return"—";for(const[d,u]of[[1e12,"tn"],[1e9,"bn"],[1e6,"m"]])if(x>=d)return"₦"+fmt(x/d,1)+u;return"₦"+fmt(x,0)}
+
+fetch("data.json?"+Date.now()).then(r=>r.json()).then(d=>{D=d;init()}).catch(()=>{$("upd").textContent="data not available yet"});
+fetch("deep.json?"+Date.now()).then(r=>r.ok?r.json():null).then(d=>{if(d){DEEP=d.stocks||{};DEEP._inf=d.inflation;
+  if(D){D.stocks.forEach(addScores);render();const h=location.hash.slice(1);if(h&&!$("stock").classList.contains("hidden"))openStock(h)}}}).catch(()=>{});
+function addScores(s){const x=DEEP[s.s];if(!x)return;const t=x.t.checks||[],f=(x.f&&x.f.checks)||[];
+  s.tc=t.length>=3?t.filter(c=>c[1]).length/t.length:null;s.tcs=t.length>=3?t.filter(c=>c[1]).length+"/"+t.length:"";
+  s.fc=f.length>=4?f.filter(c=>c[1]).length/f.length:null;s.fcs=f.length>=4?f.filter(c=>c[1]).length+"/"+f.length:""}
+fetch("backtest.json?"+Date.now()).then(r=>r.ok?r.json():null).then(b=>{BT=b;renderBT()}).catch(()=>{BT=null;renderBT()});
+
+function init(){
+  $("upd").textContent="Last updated "+D.updated;
+  const a=D.asi||{};
+  $("asi").innerHTML=a.asi?`<div>All-Share Index <b>${fmt(a.asi)}</b> <span class="${a.pct>0?'':''}">${pct(a.pct)}</span></div>`+
+    (a.adv!=null?`<div>${a.adv} up · ${a.dec} down</div>`:"")+(a.value?`<div>Value traded ${big(a.value)}</div>`:""):"";
+  $("liqmin").textContent=big(D.liq_min);$("rt").textContent="+"+fmt(D.fees.round_trip)+"%";
+  [...new Set(D.stocks.map(s=>s.sec))].sort().forEach(s=>$("sec").add(new Option(s,s)));
+  ["q"].forEach(i=>$(i).addEventListener("input",render));
+  $("go").onclick=render;["sec","setup","liq","tier","fund"].forEach(i=>$(i).onchange=render);
+  document.querySelectorAll("th[data-k]").forEach(th=>th.onclick=()=>{const k=th.dataset.k;sortDir=sortK===k?-sortDir:1;sortK=k;render()});
+  document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>tab(b.dataset.t));
+  D.stocks.forEach(addScores);render();renderLows();renderSectors();
+  const h=location.hash.slice(1);if(h&&D.stocks.find(s=>s.s===h))openStock(h);
+}
+function tab(t){document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.t===t));
+  ["screener","lows","sectors","backtest","about"].forEach(s=>$(s).classList.toggle("hidden",s!==t));$("stock").classList.add("hidden")}
+
+function match(s){
+  const q=$("q").value.trim().toLowerCase(),sec=$("sec").value,f=$("setup").value,k=new Set((s.sig||[]).map(x=>x.k));
+  if(q&&!(s.s.toLowerCase().includes(q)||String(s.n).toLowerCase().includes(q)))return false;
+  if(sec&&s.sec!==sec)return false;if($("liq").checked&&!s.liquid)return false;
+  const tier=$("tier").value;if(tier==="high"&&!(s.adv>=1e8))return false;if(tier==="med"&&!(s.adv>=5e6&&s.adv<1e8))return false;if(tier==="low"&&!(s.adv<5e6))return false;
+  if($("fund").checked&&!(s.fcs))return false;
+  if(f==="near"&&!(k.has("near_low")||k.has("new_low")))return false;if(f==="high"&&!k.has("new_high"))return false;
+  if(f==="oversold"&&!k.has("oversold"))return false;if(f==="overbought"&&!k.has("overbought"))return false;
+  if(f==="up"&&s.trend!=="Uptrend")return false;if(f==="down"&&s.trend!=="Downtrend")return false;if(f==="setup"&&!s.setup)return false;
+  return true}
+function render(){
+  const list=D.stocks.filter(match).sort((a,b)=>{const x=a[sortK],y=b[sortK];if(x==null)return 1;if(y==null)return -1;return(x>y?1:x<y?-1:0)*sortDir});
+  const q=$("q").value.trim();
+  $("count").textContent=`${list.length} of ${D.stocks.length} stocks`+(q?` match “${q}”`:"")+($("liq").checked?" (liquid only — untick to see all)":"");
+  $("rows").innerHTML=list.map(s=>`<tr onclick="openStock('${s.s}')"><td><b>${esc(s.s)}</b><br><span class="muted" style="font-size:12px">${esc(s.n).slice(0,34)}</span></td>
+   <td class="num">${naira(s.p)}</td><td class="num ${cls(s.chg)}">${pct(s.chg)}</td>
+   <td><span class="range" title="${naira(s.lo)} to ${naira(s.hi)}"><i style="left:calc(${Math.max(0,Math.min(100,s.pos))}% - 2px)"></i></span>
+   <span class="muted" style="font-size:11px"> ${naira(s.lo)}–${naira(s.hi)}</span></td>
+   <td class="num">${s.from_lo==null?"—":fmt(s.from_lo,1)+"%"}</td><td class="num">${s.rsi==null?"—":fmt(s.rsi,0)}</td>
+   <td><span class="tag ${s.trend}">${s.trend}</span></td><td class="num">${s.tcs||'<span class="muted">—</span>'}</td><td class="num">${s.fcs||'<span class="muted">—</span>'}</td><td>${esc(s.setup)||'<span class="muted">—</span>'}</td></tr>`).join("")||
+   `<tr><td colspan="10" class="muted">No stocks match. Try clearing the search or unticking “Liquid stocks only”.</td></tr>`}
+function renderLows(){
+  const l=D.stocks.filter(s=>s.liquid&&s.days>=20&&s.from_lo!=null).sort((a,b)=>a.from_lo-b.from_lo).slice(0,25);
+  $("lowrows").innerHTML=l.map(s=>`<tr onclick="openStock('${s.s}')"><td><b>${esc(s.s)}</b></td><td class="num">${naira(s.p)}</td><td class="num">${naira(s.lo)}</td>
+   <td class="num">${fmt(s.from_lo,1)}%</td><td class="num">${s.since_lo}</td><td><span class="tag ${s.trend}">${s.trend}</span></td><td class="num">${s.rsi==null?"—":fmt(s.rsi,0)}</td></tr>`).join("")||
+   `<tr><td colspan="7" class="muted">Needs at least 20 trading days of history.</td></tr>`}
+function renderSectors(){
+  const m=Math.max(1,...D.sectors.map(s=>Math.abs(s.avg)));
+  $("tiles").innerHTML=D.sectors.map(s=>{const t=Math.min(1,Math.abs(s.avg)/m),c=s.avg>=0?`rgba(31,122,82,${.12+.5*t})`:`rgba(178,58,46,${.12+.5*t})`;
+    return`<div class="tile" style="background:${c}"><b>${esc(s.name)}</b><span>${pct(s.avg)} average · ${s.up} up, ${s.down} down (${s.n})</span></div>`}).join("")}
+function renderBT(){
+  if(!BT||!BT.rules||!BT.rules.length){$("bt").innerHTML=`<p class="muted">Not enough history yet${BT?` (${BT.days} trading days stored; needs about 120)`:""}. Rule tests appear here automatically.</p>`;return}
+  $("bt").innerHTML=`<p class="muted">Tested on ${BT.days} trading days, updated ${BT.updated}, ${fmt(BT.commission*100)}% commission.</p><div class="tbl"><table><thead><tr><th>Rule</th><th class="num">Trades</th><th class="num">Won</th><th class="num">Average</th><th class="num">Median</th><th class="num">Avg days</th></tr></thead><tbody>`+
+   BT.rules.map(r=>`<tr><td><b>${esc(r.rule)}</b><br><span class="muted" style="font-size:12px;white-space:normal">${esc(r.how)}</span></td><td class="num">${r.trades}</td>
+   <td class="num">${r.trades?fmt(r.win,0)+"%":"—"}</td><td class="num ${cls(r.avg)}">${r.trades?pct(r.avg):"—"}</td><td class="num ${cls(r.median)}">${r.trades?pct(r.median):"—"}</td><td class="num">${r.days??"—"}</td></tr>`).join("")+`</tbody></table></div>`}
+
+function sma(xs,n){const o=[];let s=0;xs.forEach((x,i)=>{s+=x;if(i>=n)s-=xs[i-n];o.push(i>=n-1?s/n:null)});return o}
+function rsiJ(xs,n=14){const o=xs.map(()=>null);if(xs.length<=n)return o;let g=0,l=0;for(let i=1;i<=n;i++){const d=xs[i]-xs[i-1];g+=Math.max(d,0);l+=Math.max(-d,0)}g/=n;l/=n;
+  o[n]=l===0?100:100-100/(1+g/l);for(let i=n+1;i<xs.length;i++){const d=xs[i]-xs[i-1];g=(g*(n-1)+Math.max(d,0))/n;l=(l*(n-1)+Math.max(-d,0))/n;o[i]=l===0?100:100-100/(1+g/l)}return o}
+
+function openStock(sym){
+  const s=D.stocks.find(x=>x.s===sym);if(!s)return;location.hash=sym;
+  const lv=s.lv||{},sea=s.season;
+  $("stock").innerHTML=`<div class="panel"><button class="close" onclick="closeStock()">✕ Close</button>
+   <h2>${esc(s.s)} <span class="muted" style="font-size:16px">${esc(s.n)}</span></h2>
+   <div class="muted">${esc(s.sec)} · ${naira(s.p)} <span class="${cls(s.chg)}">${pct(s.chg)}</span> on ${s.d} · ${s.days} trading days stored${s.liquid?"":" · <b>low liquidity</b>"}</div>
+   ${s.ca?`<div class="note" style="margin-top:10px">Price gap on ${s.ca} is bigger than NGX's ±10% daily limit. This usually means a bonus, split or rights issue, so the history before it isn't comparable. Signals are paused for this stock.</div>`:""}
+   <div class="legend"><span><i style="background:var(--ink)"></i>Close</span><span><i style="background:var(--gold)"></i>20-day avg</span><span><i style="background:var(--blue)"></i>50-day avg</span><span><i style="background:var(--terra)"></i>200-day avg</span><span><i style="background:repeating-linear-gradient(90deg,#999 0 4px,transparent 4px 7px)"></i>52-week high / low</span></div>
+   <div class="chart" id="ch"><svg id="svg"></svg><div class="tip" id="tip"></div></div>
+   <div class="grid">
+    <div class="kv"><span>Trend</span><b>${s.trend}</b></div><div class="kv"><span>RSI (14)</span><b>${s.rsi==null?"—":fmt(s.rsi,0)}</b></div>
+    <div class="kv"><span>52-week low / high (${s.src52==="NGX"?"NGX figures":esc(s.src52)})</span><b>${naira(s.lo)} / ${naira(s.hi)}</b></div><div class="kv"><span>Above low · below high</span><b>${fmt(s.from_lo,1)}% · ${fmt(-s.from_hi,1)}%</b></div>
+    <div class="kv"><span>20 / 50 / 200-day avg</span><b>${naira(s.m20)} / ${naira(s.m50)} / ${naira(s.m200)}</b></div>
+    <div class="kv"><span>Avg value traded (20 days)</span><b>${big(s.adv)}</b></div>
+   </div>
+   <h3 style="margin:16px 0 4px">Today's signals</h3>
+   <ul class="sig">${(s.sig||[]).map(x=>`<li>${esc(x.t)}</li>`).join("")||"<li class='muted'>No signals today.</li>"}</ul>
+   ${deepHTML(s)}
+   ${lv.support20?`<h3 style="margin:14px 0 4px">Levels to study</h3><div class="grid">
+    <div class="kv"><span>20-day low</span><b>${naira(lv.support20)}</b></div><div class="kv"><span>2×ATR below price</span><b>${naira(lv.atr_guide)}</b></div>
+    <div class="kv"><span>52-week high</span><b>${naira(lv.resist)}</b></div><div class="kv"><span>Break-even after fees</span><b>${naira(lv.breakeven)}</b></div></div>
+    <p class="muted" style="font-size:13px">A common way traders size risk: how far is the price from a recent low or 2×ATR (the stock's normal daily swing, doubled)? Break-even is the price needed just to cover fees on a round trip.</p>`:""}
+   ${sea?`<h3 style="margin:14px 0 4px">Month-by-month history</h3><p class="muted" style="font-size:13px">Average monthly return in past years. Few years = weak evidence.</p><div class="tbl"><table style="min-width:600px"><tr><th>Month</th>${[1,2,3,4,5,6,7,8,9,10,11,12].map(m=>`<th class="num">${"JFMAMJJASOND"[m-1]}</th>`).join("")}</tr>
+    <tr><td>Average</td>${[1,2,3,4,5,6,7,8,9,10,11,12].map(m=>{const v=sea[m];return`<td class="num ${v?cls(v.avg):""}">${v?pct(v.avg):"—"}</td>`}).join("")}</tr>
+    <tr><td>Years up</td>${[1,2,3,4,5,6,7,8,9,10,11,12].map(m=>{const v=sea[m];return`<td class="num">${v?v.win+"% of "+v.yrs:"—"}</td>`}).join("")}</tr></table></div>`:""}
+  </div>`;
+  ["screener","lows","sectors","backtest","about"].forEach(x=>$(x).classList.add("hidden"));$("stock").classList.remove("hidden");
+  window.scrollTo(0,0);drawChart(s)}
+function checklist(arr){return `<ul class="sig" style="list-style:none;padding-left:0">${arr.map(c=>`<li>${c[1]?"✅":"❌"} ${esc(c[0])}${c[2]?` <span class="muted">— ${esc(c[2])}</span>`:""}</li>`).join("")}</ul>`}
+function bigS(x){return x==null?"—":(x<0?"-":"")+big(Math.abs(x))}
+function deepHTML(s){
+  const x=DEEP[s.s];if(!x)return`<p class="muted">The full report for this stock appears after tonight's update.</p>`;
+  const t=x.t,f=x.f||{},r=f.results;let h="";
+  const n=t.checks.length,p=t.checks.filter(c=>c[1]).length;
+  h+=`<h3 style="margin:18px 0 4px">📈 Chart picture ${n>=3?`<span class="tag">${p} of ${n} checks</span>`:""}</h3>`;
+  const rets=Object.entries(t.ret).filter(([k,v])=>v!=null);
+  if(rets.length)h+=`<div class="grid">${rets.map(([k,v])=>`<div class="kv"><span>${k}</span><b class="${cls(v)}">${pct(v)}</b></div>`).join("")}</div>`;
+  h+=`<div class="grid">`+(t.rs?`<div class="kv"><span>Vs All-Share Index (${t.rs[1]} days)</span><b class="${cls(t.rs[0])}">${pct(t.rs[0])}</b></div>`:"")+
+    (t.vol!=null?`<div class="kv"><span>Volatility (a year)</span><b>${fmt(t.vol,0)}%</b></div>`:"")+(t.mdd!=null?`<div class="kv"><span>Biggest fall from a peak</span><b>${fmt(t.mdd,1)}%</b></div>`:"")+
+    (t.vol_trend!=null?`<div class="kv"><span>Volume vs previous 20 days</span><b class="${cls(t.vol_trend)}">${pct(t.vol_trend)}</b></div>`:"")+
+    `<div class="kv"><span>Support (turning points)</span><b>${t.sup.map(naira).join(", ")||"none below"}</b></div><div class="kv"><span>Resistance</span><b>${t.res.map(naira).join(", ")||"none above"}</b></div></div>`;
+  if(n)h+=checklist(t.checks);
+  const fn=(f.checks||[]).length,fp=(f.checks||[]).filter(c=>c[1]).length;
+  h+=`<h3 style="margin:18px 0 4px">📊 Business picture ${fn>=4?`<span class="tag">${fp} of ${fn} checks</span>`:""}</h3>`;
+  if(r){
+    const badge={"verified":["✅","Verified","#E1F0E7"],"partly verified":["🟡","Partly verified","#FFF4D6"],"unverified":["⚠️","Unverified","#F6E2DE"],"rejected":["❌","Figures rejected","#F6E2DE"]}[f.status]||["","",""];
+    const per=(r.months?(r.months===12?"FY":r.months+"M"):"")+(r.period_end?" to "+new Date(r.period_end).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"}):"");
+    h+=`<div style="display:flex;gap:6px;flex-wrap:wrap;margin:6px 0">${badge[1]?`<span class="tag" style="background:${badge[2]}">${badge[0]} ${badge[1]}</span>`:""}
+      ${per?`<span class="tag">📅 ${esc(per)}</span>`:""}<span class="tag">${esc((r.basis||"group").replace(/^./,c=>c.toUpperCase()))} figures</span>
+      <span class="tag">${r.audited?"Audited":"Unaudited"}</span>${f.as_of?`<span class="tag">Checked ${esc(f.as_of)}</span>`:""}
+      ${r.url?`<a class="tag" href="${esc(r.url)}" target="_blank" rel="noopener" style="text-decoration:none;color:inherit">📄 Open the filing</a>`:""}</div>`;
+    if(r.age_days>150)h+=`<div class="note">These results are about ${Math.round(r.age_days/30)} months old. Newer results may not have been filed yet, so treat the ratios as dated.</div>`;
+  }
+  if(f.source&&(f.status==="verified"||f.status==="partly verified"||!r)){
+    h+=`<p class="muted" style="font-size:13px">Ratios from ${esc(f.source)}${f.period?", "+esc(f.period):""}. Profit is profit attributable to shareholders of the parent.</p>`;
+    if(r&&r.rev!=null)h+=`<div class="grid"><div class="kv"><span>Revenue</span><b>${bigS(r.rev)}</b> <span class="${cls(f.rev_g)}">${pct(f.rev_g)} y/y</span></div>
+      <div class="kv"><span>Profit to shareholders</span><b>${bigS(r.pat)}</b> <span class="${cls(f.pat_g)}">${pct(f.pat_g)} y/y</span></div>
+      ${f.underlying_pbt!=null&&(r.fx||r.oneoff)?`<div class="kv"><span>Profit before tax · underlying (excl. FX and one-offs)</span><b>${bigS(r.pbt)} · ${bigS(f.underlying_pbt)}</b></div>`:""}
+      <div class="kv"><span>Equity · total assets</span><b>${bigS(r.eq)} · ${bigS(r.assets)}</b></div>${r.debt!=null?`<div class="kv"><span>Borrowings</span><b>${bigS(r.debt)}</b></div>`:""}</div>`;
+    const kv=(l,v)=>`<div class="kv"><span>${l}</span><b>${v}</b></div>`,P=(v,d=1)=>v!=null?fmt(v,d)+"%":"—";
+    h+=`<div class="grid">`+kv("P/E",f.pe!=null?fmt(f.pe,1)+"x":"—")+kv("P/B",f.pb!=null?fmt(f.pb,1)+"x":"—")+kv("ROE",P(f.roe))+
+      kv("EPS",naira(f.eps))+kv("Net margin",P(f.margin))+kv("Dividend yield",P(f.dy))+
+      (f.bank?kv("Cost-to-income",P(f.cti,0))+kv("Loan-to-deposit",P(f.ldr,0))+kv("Net interest income y/y",pct(f.nii_g))+kv("Capital adequacy",P(f.car))+kv("Bad loans (NPL)",P(f.npl))+kv("Equity / assets",P(f.eq_assets)):
+       f.insurer?kv("Equity / assets",P(f.eq_assets)):kv("Debt / equity",f.de!=null?fmt(f.de,2)+"x":"—")+kv("Current ratio",f.cr!=null?fmt(f.cr,2)+"x":"—"))+
+      (f.pe>0?kv("Earnings yield",fmt(100/f.pe,1)+"%"):"")+`</div>`;
+    if(f.check_text)h+=`<p class="muted" style="font-size:13px">🧪 ${esc(f.check_text)}${f.check_eps?"; EPS matches profit ÷ shares ✓":""}. Balance sheet, tax and unit checks passed.</p>`;
+    const ev=r&&r.evidence?Object.entries(r.evidence):[];
+    if(ev.length)h+=`<details style="font-size:13px;margin:4px 0 8px"><summary class="muted" style="cursor:pointer">Evidence: where each figure is printed in the filing</summary><ul class="sig">${ev.map(([k,e])=>`<li><b>${esc(k.replace(/_/g," "))}</b>, page ${esc(e.page??"?")}: <span class="muted">“${esc(e.line)}”</span></li>`).join("")}</ul></details>`;
+    if(fn)h+=checklist(f.checks);
+    if(f.bank)h+=`<p class="muted" style="font-size:13px">Bank: debt and current-ratio tests don't apply, so cost, lending and capital tests are used instead.</p>`;
+    if(r&&r.notes)h+=`<p class="muted" style="font-size:13px">Note from the statements: ${esc(r.notes)}</p>`;
+  }
+  (f.flags||[]).forEach(w=>h+=`<p style="font-size:13px;margin:4px 0">${w.startsWith("⚠️")?"":"ℹ️ "}${esc(w)}</p>`);
+  (f.warnings||[]).forEach(w=>h+=`<p class="muted" style="font-size:13px">⚠️ ${esc(w)}</p>`);
+  if(f.filings&&f.filings.length)h+=`<p class="muted" style="font-size:13px">Recent filings: ${f.filings.map(y=>esc(y.date+" "+y.title)).join("; ")}</p>`;
+  h+=`<h3 style="margin:18px 0 4px">🧭 What the numbers say</h3><ul class="sig">${(x.sum||[]).map(y=>`<li>${esc(y.replace(/^• /,""))}</li>`).join("")}</ul>
+    <p class="muted" style="font-size:12px">Checklists show which common tests a stock passes. They are not ratings or recommendations. Inflation used: ${DEEP._inf}% (NBS).</p>`;
+  return h}
+function closeStock(){history.replaceState(null,"",location.pathname);tab("screener")}
+
+function drawChart(s){
+  const svg=$("svg"),W=$("ch").clientWidth||800,H=380,pL=8,pR=62,pT=10,pH=230,vT=250,vH=40,rT=305,rH=60;
+  const c=s.h.c,dts=s.h.d,v=s.h.v,n=c.length;svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.setAttribute("height",H);
+  if(n<2){svg.innerHTML=`<text x="10" y="30" fill="#6E6A60">Chart appears after a few trading days.</text>`;return}
+  const m20=sma(c,20),m50=sma(c,50),m200=sma(c,200),r=rsiJ(c);
+  const all=c.concat([s.hi,s.lo],m20,m50,m200).filter(x=>x!=null),mn=Math.min(...all),mx=Math.max(...all),pad=(mx-mn)*.06||1;
+  const X=i=>pL+(W-pL-pR)*i/(n-1),Y=p=>pT+pH*(1-(p-(mn-pad))/((mx+pad)-(mn-pad))),vm=Math.max(1,...v),RY=x=>rT+rH*(1-x/100);
+  const path=(arr,f)=>{let d="",on=false;arr.forEach((x,i)=>{if(x==null){on=false;return}d+=(on?"L":"M")+X(i).toFixed(1)+","+f(x).toFixed(1);on=true});return d};
+  let g="";const ticks=5;for(let k=0;k<=ticks;k++){const p=mn-pad+((mx+pad)-(mn-pad))*k/ticks,y=Y(p);g+=`<line x1="${pL}" x2="${W-pR}" y1="${y}" y2="${y}" stroke="#EEE8DC"/><text x="${W-pR+6}" y="${y+4}" font-size="11" fill="#6E6A60">${fmt(p,p>=100?0:2)}</text>`}
+  const step=Math.max(1,Math.floor(n/6));for(let i=0;i<n;i+=step)g+=`<text x="${X(i)}" y="${H-2}" font-size="11" fill="#6E6A60" text-anchor="${i===0?'start':'middle'}">${new Date(dts[i]).toLocaleDateString("en-GB",{month:"short",year:"2-digit"})}</text>`;
+  g+=`<line x1="${pL}" x2="${W-pR}" y1="${Y(s.hi)}" y2="${Y(s.hi)}" stroke="#999" stroke-dasharray="4 3"/><text x="${pL+4}" y="${Y(s.hi)-4}" font-size="10" fill="#6E6A60" paint-order="stroke" stroke="#fff" stroke-width="3">52-week high ${naira(s.hi)}</text>`;
+  g+=`<line x1="${pL}" x2="${W-pR}" y1="${Y(s.lo)}" y2="${Y(s.lo)}" stroke="#999" stroke-dasharray="4 3"/><text x="${pL+4}" y="${Y(s.lo)+13}" font-size="10" fill="#6E6A60" paint-order="stroke" stroke="#fff" stroke-width="3">52-week low ${naira(s.lo)}</text>`;
+  const bw=Math.max(1,(W-pL-pR)/n-1);v.forEach((x,i)=>{const h=vH*x/vm;if(h>0)g+=`<rect x="${X(i)-bw/2}" y="${vT+vH-h}" width="${bw}" height="${h}" fill="#C9C0AE" rx="1"/>`});
+  g+=`<text x="${W-pR+6}" y="${vT+12}" font-size="10" fill="#6E6A60">Volume</text>`;
+  [30,70].forEach(l=>g+=`<line x1="${pL}" x2="${W-pR}" y1="${RY(l)}" y2="${RY(l)}" stroke="#E4DDD0" stroke-dasharray="3 3"/><text x="${W-pR+6}" y="${RY(l)+4}" font-size="10" fill="#6E6A60">${l}</text>`);
+  g+=`<text x="${W-pR+6}" y="${rT+rH+4}" font-size="10" fill="#6E6A60">RSI</text><path d="${path(r,RY)}" fill="none" stroke="#2F6FA3" stroke-width="1.5"/>`;
+  g+=`<path d="${path(m200,Y)}" fill="none" stroke="var(--terra)" stroke-width="2"/><path d="${path(m50,Y)}" fill="none" stroke="var(--blue)" stroke-width="2"/>`+
+     `<path d="${path(m20,Y)}" fill="none" stroke="var(--gold)" stroke-width="2"/><path d="${path(c,Y)}" fill="none" stroke="var(--ink)" stroke-width="2"/>`;
+  g+=`<line id="xh" y1="${pT}" y2="${rT+rH}" stroke="#1E3A2F" stroke-opacity=".35" visibility="hidden"/><circle id="dot" r="4" fill="var(--ink)" stroke="#fff" stroke-width="2" visibility="hidden"/>`;
+  g+=`<rect x="${pL}" y="0" width="${W-pL-pR}" height="${H}" fill="transparent" id="hit"/>`;svg.innerHTML=g;
+  const tip=$("tip"),hit=$("hit"),xh=$("xh"),dot=$("dot");
+  const move=e=>{const b=svg.getBoundingClientRect(),px=(e.touches?e.touches[0].clientX:e.clientX)-b.left,sx=px*W/b.width;
+    const i=Math.max(0,Math.min(n-1,Math.round((sx-pL)/(W-pL-pR)*(n-1))));
+    xh.setAttribute("x1",X(i));xh.setAttribute("x2",X(i));xh.setAttribute("visibility","visible");dot.setAttribute("cx",X(i));dot.setAttribute("cy",Y(c[i]));dot.setAttribute("visibility","visible");
+    tip.innerHTML=`<b>${dts[i]}</b><br>Close ${naira(c[i])}`+(m20[i]?`<br>20-day ${naira(m20[i])}`:"")+(m50[i]?`<br>50-day ${naira(m50[i])}`:"")+(m200[i]?`<br>200-day ${naira(m200[i])}`:"")+(r[i]!=null?`<br>RSI ${fmt(r[i],0)}`:"")+`<br>Volume ${fmt(v[i],0)}`;
+    tip.style.display="block";const tx=X(i)*b.width/W;tip.style.left=(tx>b.width/2?tx-tip.offsetWidth-12:tx+12)+"px";tip.style.top="10px"};
+  hit.addEventListener("mousemove",move);hit.addEventListener("touchmove",move,{passive:true});
+  hit.addEventListener("mouseleave",()=>{tip.style.display="none";xh.setAttribute("visibility","hidden");dot.setAttribute("visibility","hidden")})}
+</script>
+</body>
+</html>
