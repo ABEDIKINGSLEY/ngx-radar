@@ -1,0 +1,21 @@
+{
+ "last_snapshot": {
+  "date": "2026-12-30",
+  "asi": 235699.93,
+  "pct": -0.1581,
+  "value": 314321561001.98,
+  "adv": 0,
+  "dec": 0
+ },
+ "alerts": {
+  "OKOMUOIL:📉 Near or at 52-week lows": "2026-12-30",
+  "REDSTAREX:📉 Near or at 52-week lows": "2026-12-30",
+  "BUAFOODS:📉 Near or at 52-week lows": "2026-12-30",
+  "NSLTECH:📉 Near or at 52-week lows": "2026-12-30",
+  "MECURE:📉 Near or at 52-week lows": "2026-12-30",
+  "TRANSCOHOT:📈 New highs": "2026-12-30",
+  "NREIT:📈 New highs": "2026-12-30"
+ },
+ "last_run": "2026-12-30T17:52:19.817574+01:00",
+ "done": "2026-12-30"
+}

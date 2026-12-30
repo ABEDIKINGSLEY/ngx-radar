@@ -1,0 +1,458 @@
+{
+ "https://doclib.ngxgroup.com/Financial_NewsDocs/48550_VITAFOAM_NIGERIA_PLC-_QUARTER_5_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf": {
+  "company": "Vitafoam Nigeria PLC",
+  "period_label": "year ended September 30, 2026",
+  "period_end": "2026-09-30",
+  "months": 12,
+  "audited": true,
+  "basis": "group",
+  "unit": "thousands",
+  "industry": "other",
+  "revenue": 117341278,
+  "revenue_prior": 111379338,
+  "profit_before_tax": 32385558,
+  "profit_before_tax_prior": 21480472,
+  "income_tax": 10602659,
+  "profit_after_tax": 21782899,
+  "profit_after_tax_prior": 14537221,
+  "profit_owners": 20359044,
+  "profit_owners_prior": 13511380,
+  "fx_gain_loss": -765636,
+  "one_off_items": 740515,
+  "eps": 1356,
+  "eps_unit": "kobo",
+  "total_assets": 80521762,
+  "total_equity": 50607200,
+  "total_liabilities": 29914562,
+  "equity_owners": 47184592,
+  "borrowings": 2086324,
+  "cash": 20453176,
+  "current_assets": 62750531,
+  "current_liabilities": 21604433,
+  "operating_cash_flow": 24876599,
+  "interest_income": 857916,
+  "interest_expense": 1068743,
+  "net_interest_income": null,
+  "net_interest_income_prior": null,
+  "operating_income": null,
+  "operating_expenses": null,
+  "loans_to_customers": null,
+  "customer_deposits": null,
+  "capital_adequacy_pct": null,
+  "npl_pct": null,
+  "dividend_per_share": 5.3,
+  "dividend_unit": "naira",
+  "evidence": {
+   "revenue": {
+    "page": 37,
+    "line": "Revenue 117,341,278 111,379,338 101,293,267 97,403,303"
+   },
+   "profit_after_tax": {
+    "page": 37,
+    "line": "Profit for the year 21,782,899 14,537,221 18,764,333 11,791,101"
+   },
+   "total_equity": {
+    "page": 38,
+    "line": "Total Equity and Liabilities 80,521,762 65,275,388 68,430,203 54,522,811"
+   },
+   "total_assets": {
+    "page": 38,
+    "line": "Total Assets 80,521,762 65,275,388 68,430,203 54,522,811"
+   },
+   "total_liabilities": {
+    "page": 38,
+    "line": "Total Liabilities 29,914,562 29,720,927 25,359,902 24,610,086"
+   }
+  },
+  "notes": "Financial statements prepared under IFRS for the year ended September 30, 2026.",
+  "_model": "gemini-flash-lite-latest",
+  "_title": "Audited financial statements for the year ended 30 september 2026",
+  "_date": "2026-12-25",
+  "_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48550_VITAFOAM_NIGERIA_PLC-_QUARTER_5_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf",
+  "_sym": "VITAFOAM",
+  "_sha": "1e602ad23b21e6c3",
+  "_has_text": true,
+  "_textcheck": {
+   "revenue": true,
+   "profit_after_tax": true,
+   "total_equity": true,
+   "total_assets": false,
+   "total_liabilities": false
+  },
+  "_evidence": {
+   "revenue": {
+    "page": 37,
+    "line": "Revenue 117,341,278 111,379,338 101,293,267 97,403,303",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "profit_after_tax": {
+    "page": 37,
+    "line": "Profit for the year 21,782,899 14,537,221 18,764,333 11,791,101",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_equity": {
+    "page": 38,
+    "line": "Total Equity and Liabilities 80,521,762 65,275,388 68,430,203 54,522,811",
+    "in_line": false,
+    "on_page": null,
+    "sign": null
+   },
+   "total_assets": {
+    "page": 38,
+    "line": "Total Assets 80,521,762 65,275,388 68,430,203 54,522,811",
+    "in_line": true,
+    "on_page": null,
+    "sign": true
+   },
+   "total_liabilities": {
+    "page": 38,
+    "line": "Total Liabilities 29,914,562 29,720,927 25,359,902 24,610,086",
+    "in_line": true,
+    "on_page": null,
+    "sign": true
+   }
+  }
+ },
+ "https://doclib.ngxgroup.com/Financial_NewsDocs/48541_PZ_CUSSONS_NIGERIA_PLC-PZCN-_Q2_FY27_MARKET_ANNOUNCEMENT_CORPORATE_ACTIONS_DECEMBER_2026.pdf": {
+  "company": "PZ Cussons Nigeria PLC",
+  "period_label": "six months ended 30 November 2026",
+  "period_end": "2026-11-30",
+  "months": 6,
+  "audited": false,
+  "basis": "group",
+  "unit": "thousands",
+  "industry": "other",
+  "revenue": 145079286,
+  "revenue_prior": 127902602,
+  "profit_before_tax": 19830600,
+  "profit_before_tax_prior": 37911849,
+  "income_tax": 9463042,
+  "profit_after_tax": 10367558,
+  "profit_after_tax_prior": 21428263,
+  "profit_owners": null,
+  "profit_owners_prior": null,
+  "fx_gain_loss": null,
+  "one_off_items": null,
+  "eps": null,
+  "eps_unit": null,
+  "total_assets": null,
+  "total_equity": 67124204,
+  "total_liabilities": null,
+  "equity_owners": null,
+  "borrowings": null,
+  "cash": null,
+  "current_assets": null,
+  "current_liabilities": null,
+  "operating_cash_flow": null,
+  "interest_income": null,
+  "interest_expense": null,
+  "net_interest_income": null,
+  "net_interest_income_prior": null,
+  "operating_income": null,
+  "operating_expenses": null,
+  "loans_to_customers": null,
+  "customer_deposits": null,
+  "capital_adequacy_pct": null,
+  "npl_pct": null,
+  "dividend_per_share": null,
+  "dividend_unit": null,
+  "evidence": {
+   "revenue": {
+    "page": 1,
+    "line": "Revenue 145,079,286 127,902,602 13"
+   },
+   "profit_after_tax": {
+    "page": 1,
+    "line": "Profit after tax 10,367,558 21,428,263 (52)"
+   },
+   "total_equity": {
+    "page": 1,
+    "line": "Total equity 67,124,204 66,642,175 1"
+   },
+   "total_assets": {
+    "page": null,
+    "line": null
+   },
+   "total_liabilities": {
+    "page": null,
+    "line": null
+   }
+  },
+  "notes": "Profit after tax declined by 52% primarily reflecting lower non-core disposal and foreign exchange gains compared to the prior year.",
+  "_model": "gemini-flash-lite-latest",
+  "_title": "Pzcn- q2 fy27 market announcement",
+  "_date": "2026-12-23",
+  "_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48541_PZ_CUSSONS_NIGERIA_PLC-PZCN-_Q2_FY27_MARKET_ANNOUNCEMENT_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+  "_sym": "PZ",
+  "_sha": "d48961bd0eac7419",
+  "_has_text": true,
+  "_textcheck": {
+   "revenue": true,
+   "profit_after_tax": true,
+   "total_equity": true
+  },
+  "_evidence": {
+   "revenue": {
+    "page": 1,
+    "line": "Revenue 145,079,286 127,902,602 13",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "profit_after_tax": {
+    "page": 1,
+    "line": "Profit after tax 10,367,558 21,428,263 (52)",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_equity": {
+    "page": 1,
+    "line": "Total equity 67,124,204 66,642,175 1",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   }
+  }
+ },
+ "https://doclib.ngxgroup.com/Financial_NewsDocs/48571_JOHN_HOLT_PLC.-_QUARTER_5_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf": {
+  "company": "JOHN HOLT PLC",
+  "period_label": "YEAR ENDED 30 SEPTEMBER 2026",
+  "period_end": "2026-09-30",
+  "months": 12,
+  "audited": true,
+  "basis": "group",
+  "unit": "millions",
+  "industry": "other",
+  "revenue": 2966,
+  "revenue_prior": 1449,
+  "profit_before_tax": 4834,
+  "profit_before_tax_prior": 364,
+  "income_tax": 1111,
+  "profit_after_tax": 3723,
+  "profit_after_tax_prior": 469,
+  "profit_owners": 3723,
+  "profit_owners_prior": 469,
+  "fx_gain_loss": 95,
+  "one_off_items": 5340,
+  "eps": 955,
+  "eps_unit": "kobo",
+  "total_assets": 16224,
+  "total_equity": 8989,
+  "total_liabilities": 7235,
+  "equity_owners": 8989,
+  "borrowings": 971,
+  "cash": 697,
+  "current_assets": 2755,
+  "current_liabilities": 5012,
+  "operating_cash_flow": 36,
+  "interest_income": null,
+  "interest_expense": 250,
+  "net_interest_income": null,
+  "net_interest_income_prior": null,
+  "operating_income": null,
+  "operating_expenses": null,
+  "loans_to_customers": null,
+  "customer_deposits": null,
+  "capital_adequacy_pct": null,
+  "npl_pct": null,
+  "dividend_per_share": null,
+  "dividend_unit": null,
+  "evidence": {
+   "revenue": {
+    "page": 21,
+    "line": "Revenue 11 2,966 1,449 2,966 1,449"
+   },
+   "profit_after_tax": {
+    "page": 21,
+    "line": "Profit after tax 3,723 469 1,425 153"
+   },
+   "total_equity": {
+    "page": 24,
+    "line": "Total equity 8,989 5,266 4,089 2,664"
+   },
+   "total_assets": {
+    "page": 23,
+    "line": "Total Asset 16,224 9,740 10,672 6,712"
+   },
+   "total_liabilities": {
+    "page": 24,
+    "line": "Total liabilities 7,235 4,474 6,583 4,048"
+   }
+  },
+  "notes": "Significant fair value gain on investment properties included in other operating income.",
+  "_model": "gemini-flash-lite-latest",
+  "_title": "Audited financial statements for the year ended 30 september 2026",
+  "_date": "2026-12-30",
+  "_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48571_JOHN_HOLT_PLC.-_QUARTER_5_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf",
+  "_sym": "JOHNHOLT",
+  "_sha": "69b38301b7c2a62d",
+  "_has_text": true,
+  "_textcheck": {
+   "revenue": true,
+   "profit_after_tax": true,
+   "total_equity": true,
+   "total_assets": true,
+   "total_liabilities": true
+  },
+  "_evidence": {
+   "revenue": {
+    "page": 21,
+    "line": "Revenue 11 2,966 1,449 2,966 1,449",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "profit_after_tax": {
+    "page": 21,
+    "line": "Profit after tax 3,723 469 1,425 153",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_equity": {
+    "page": 24,
+    "line": "Total equity 8,989 5,266 4,089 2,664",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_assets": {
+    "page": 23,
+    "line": "Total Asset 16,224 9,740 10,672 6,712",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_liabilities": {
+    "page": 24,
+    "line": "Total liabilities 7,235 4,474 6,583 4,048",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   }
+  }
+ },
+ "https://doclib.ngxgroup.com/Financial_NewsDocs/48195_ABBEY_BANK_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf": {
+  "company": "ABBEY BANK PLC",
+  "period_label": "9 months to 30 September 2026",
+  "period_end": "2026-09-30",
+  "months": 9,
+  "audited": false,
+  "basis": "company",
+  "unit": "thousands",
+  "industry": "bank",
+  "revenue": 30153637,
+  "revenue_prior": 13686845,
+  "profit_before_tax": 3232547,
+  "profit_before_tax_prior": 1520303,
+  "income_tax": 969294,
+  "profit_after_tax": 2263253,
+  "profit_after_tax_prior": 1451869,
+  "profit_owners": 2263253,
+  "profit_owners_prior": 1451869,
+  "fx_gain_loss": null,
+  "one_off_items": null,
+  "eps": 8.22,
+  "eps_unit": "kobo",
+  "total_assets": 375733267,
+  "total_equity": 73759355,
+  "total_liabilities": 301973912,
+  "equity_owners": 73759355,
+  "borrowings": 7146737,
+  "cash": 10614,
+  "current_assets": null,
+  "current_liabilities": null,
+  "operating_cash_flow": 225767106,
+  "interest_income": 28834457,
+  "interest_expense": 22275004,
+  "net_interest_income": 6559453,
+  "net_interest_income_prior": 3099983,
+  "operating_income": 7878633,
+  "operating_expenses": 4646086,
+  "loans_to_customers": 11078246,
+  "customer_deposits": 263809173,
+  "capital_adequacy_pct": null,
+  "npl_pct": null,
+  "dividend_per_share": 12,
+  "dividend_unit": "kobo",
+  "evidence": {
+   "revenue": {
+    "page": 3,
+    "line": "Gross Earnings 30,153,637 13,686,845 120.31"
+   },
+   "profit_after_tax": {
+    "page": 4,
+    "line": "Profit after tax for the period 2,263,253 1,675,486 1,451,869 641,873"
+   },
+   "total_equity": {
+    "page": 5,
+    "line": "Total Equity 73,759,355 10,787,416"
+   },
+   "total_assets": {
+    "page": 5,
+    "line": "Total Assets 375,733,267 165,828,796"
+   },
+   "total_liabilities": {
+    "page": 5,
+    "line": "301,973,912 155,041,380"
+   }
+  },
+  "notes": "The Bank obtained final approval from CBN to convert from a mortgage bank to a regional commercial bank on 5 June 2026.",
+  "_model": "gemini-flash-lite-latest",
+  "_title": "Quarter 3 - financial statement for 2026",
+  "_date": "2026-10-28",
+  "_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48195_ABBEY_BANK_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+  "_sym": "ABBEYBANK",
+  "_sha": "682f1c3b68dddba7",
+  "_has_text": true,
+  "_textcheck": {
+   "revenue": true,
+   "profit_after_tax": true,
+   "total_equity": true,
+   "total_assets": true,
+   "total_liabilities": true
+  },
+  "_evidence": {
+   "revenue": {
+    "page": 3,
+    "line": "Gross Earnings 30,153,637 13,686,845 120.31",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "profit_after_tax": {
+    "page": 4,
+    "line": "Profit after tax for the period 2,263,253 1,675,486 1,451,869 641,873",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_equity": {
+    "page": 5,
+    "line": "Total Equity 73,759,355 10,787,416",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_assets": {
+    "page": 5,
+    "line": "Total Assets 375,733,267 165,828,796",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_liabilities": {
+    "page": 5,
+    "line": "301,973,912 155,041,380",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   }
+  }
+ }
+}

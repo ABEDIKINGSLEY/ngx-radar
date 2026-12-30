@@ -1,0 +1,57 @@
+{
+ "https://doclib.ngxgroup.com/Financial_NewsDocs/48550_VITAFOAM_NIGERIA_PLC-_QUARTER_5_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf": {
+  "sym": "VITAFOAM",
+  "title": "Audited financial statements for the year ended 30 september 2026",
+  "period": "year ended September 30, 2026",
+  "sha": "1e602ad23b21e6c3",
+  "status": "rejected",
+  "problems": [
+   "several figures couldn't be matched to the PDF text"
+  ],
+  "tries": 0,
+  "next_try": null,
+  "updated": "2026-12-30"
+ },
+ "https://doclib.ngxgroup.com/Financial_NewsDocs/48541_PZ_CUSSONS_NIGERIA_PLC-PZCN-_Q2_FY27_MARKET_ANNOUNCEMENT_CORPORATE_ACTIONS_DECEMBER_2026.pdf": {
+  "sym": "PZ",
+  "title": "Pzcn- q2 fy27 market announcement",
+  "period": "six months ended 30 November 2026",
+  "sha": "d48961bd0eac7419",
+  "status": "verified",
+  "problems": [],
+  "tries": 0,
+  "next_try": null,
+  "updated": "2026-12-30"
+ },
+ "https://doclib.ngxgroup.com/Financial_NewsDocs/48571_JOHN_HOLT_PLC.-_QUARTER_5_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf": {
+  "sym": "JOHNHOLT",
+  "title": "Audited financial statements for the year ended 30 september 2026",
+  "period": "YEAR ENDED 30 SEPTEMBER 2026",
+  "sha": "69b38301b7c2a62d",
+  "status": "verified",
+  "problems": [],
+  "tries": 0,
+  "next_try": null,
+  "updated": "2026-12-30"
+ },
+ "https://doclib.ngxgroup.com/Financial_NewsDocs/48134_FIRST_HOLDCO_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf": {
+  "sym": "FIRSTHOLDCO",
+  "title": "Quarter 3 - financial statement for 2026",
+  "tries": 1,
+  "error": "AI busy (last: gemini-flash-lite-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Sp",
+  "status": "failed_retry",
+  "next_try": "2026-12-31",
+  "updated": "2026-12-30"
+ },
+ "https://doclib.ngxgroup.com/Financial_NewsDocs/48195_ABBEY_BANK_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf": {
+  "sym": "ABBEYBANK",
+  "title": "Quarter 3 - financial statement for 2026",
+  "period": "9 months to 30 September 2026",
+  "sha": "682f1c3b68dddba7",
+  "status": "verified",
+  "problems": [],
+  "tries": 0,
+  "next_try": null,
+  "updated": "2026-12-30"
+ }
+}

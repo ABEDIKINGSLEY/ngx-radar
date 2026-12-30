@@ -1,0 +1,503 @@
+{
+ "VITAFOAM": {
+  "status": "rejected",
+  "bank": false,
+  "insurer": false,
+  "check_text": "not found in the PDF text: total assets, total liabilities",
+  "check_eps": true,
+  "checks": [],
+  "warnings": [
+   "figures not used: several figures couldn't be matched to the PDF text"
+  ],
+  "flags": [],
+  "mcap": 201135725518.0,
+  "results": {
+   "title": "Audited financial statements for the year ended 30 september 2026",
+   "date": "2026-12-25",
+   "label": "year ended September 30, 2026",
+   "months": 12,
+   "period_end": "2026-09-30",
+   "age_days": 91,
+   "audited": true,
+   "basis": "group",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48550_VITAFOAM_NIGERIA_PLC-_QUARTER_5_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf",
+   "rev": 117341278000.0,
+   "rev0": 111379338000.0,
+   "pat": 20359044000.0,
+   "pat0": 13511380000.0,
+   "pbt": 32385558000.0,
+   "fx": -765636000.0,
+   "oneoff": 740515000.0,
+   "eq": 47184592000.0,
+   "assets": 80521762000.0,
+   "debt": 2086324000.0,
+   "cash": 20453176000.0,
+   "notes": "Financial statements prepared under IFRS for the year ended September 30, 2026.",
+   "evidence": {
+    "revenue": {
+     "page": 37,
+     "line": "Revenue 117,341,278 111,379,338 101,293,267 97,403,303"
+    },
+    "profit_after_tax": {
+     "page": 37,
+     "line": "Profit for the year 21,782,899 14,537,221 18,764,333 11,791,101"
+    },
+    "total_equity": {
+     "page": 38,
+     "line": "Total Equity and Liabilities 80,521,762 65,275,388 68,430,203 54,522,811"
+    },
+    "total_assets": {
+     "page": 38,
+     "line": "Total Assets 80,521,762 65,275,388 68,430,203 54,522,811"
+    },
+    "total_liabilities": {
+     "page": 38,
+     "line": "Total Liabilities 29,914,562 29,720,927 25,359,902 24,610,086"
+    }
+   }
+  },
+  "filings": [
+   {
+    "title": "Closed period",
+    "date": "2026-12-30"
+   },
+   {
+    "title": "Corporate actions",
+    "date": "2026-12-29"
+   },
+   {
+    "title": "Audited financial statements for the year ended 30 september 2026",
+    "date": "2026-12-25"
+   },
+   {
+    "title": "Outcome of board meeting",
+    "date": "2026-12-18"
+   }
+  ],
+  "as_of": "2026-12-30"
+ },
+ "PZ": {
+  "source": "results: six months ended 30 November 2026",
+  "period": "annualised from 6 months",
+  "status": "verified",
+  "pe": 11.489138652515857,
+  "pb": 3.5490718474665264,
+  "roe": 30.890669481905515,
+  "eps": 5.22232360620536,
+  "margin": 7.146132494751869,
+  "rev_g": 13.429503177738322,
+  "pat_g": -51.617366279291986,
+  "underlying_pbt": 19830600000.0,
+  "bank": false,
+  "insurer": false,
+  "check_text": "key figures found in the PDF text ✓",
+  "checks": [
+   [
+    "Profitable",
+    true,
+    "positive earnings"
+   ],
+   [
+    "P/E under 10",
+    false,
+    "P/E 11.5x"
+   ],
+   [
+    "P/B under 1.5",
+    false,
+    "P/B 3.5x"
+   ],
+   [
+    "ROE above 15%",
+    true,
+    "ROE 30.9%"
+   ],
+   [
+    "Profit growing faster than inflation (13.9%)",
+    false,
+    "profit -51.6% y/y"
+   ],
+   [
+    "Revenue growing",
+    true,
+    "revenue +13.4% y/y"
+   ]
+  ],
+  "score": 5.0,
+  "warnings": [],
+  "flags": [],
+  "mcap": 238228622700.0,
+  "results": {
+   "title": "Pzcn- q2 fy27 market announcement",
+   "date": "2026-12-23",
+   "label": "six months ended 30 November 2026",
+   "months": 6,
+   "period_end": "2026-11-30",
+   "age_days": 30,
+   "audited": false,
+   "basis": "group",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48541_PZ_CUSSONS_NIGERIA_PLC-PZCN-_Q2_FY27_MARKET_ANNOUNCEMENT_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
+   "rev": 145079286000.0,
+   "rev0": 127902602000.0,
+   "pat": 10367558000.0,
+   "pat0": 21428263000.0,
+   "pbt": 19830600000.0,
+   "fx": null,
+   "oneoff": null,
+   "eq": 67124204000.0,
+   "assets": null,
+   "debt": null,
+   "cash": null,
+   "notes": "Profit after tax declined by 52% primarily reflecting lower non-core disposal and foreign exchange gains compared to the prior year.",
+   "evidence": {
+    "revenue": {
+     "page": 1,
+     "line": "Revenue 145,079,286 127,902,602 13"
+    },
+    "profit_after_tax": {
+     "page": 1,
+     "line": "Profit after tax 10,367,558 21,428,263 (52)"
+    },
+    "total_equity": {
+     "page": 1,
+     "line": "Total equity 67,124,204 66,642,175 1"
+    }
+   }
+  },
+  "filings": [
+   {
+    "title": "Pzcn- q2 fy27 market announcement",
+    "date": "2026-12-23"
+   },
+   {
+    "title": "Quarter 2 - financial statement for 2027",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "Pzcn- post board meeting notification",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "Notices of board meeting (bm) - notice",
+    "date": "2026-12-08"
+   }
+  ],
+  "as_of": "2026-12-30"
+ },
+ "JOHNHOLT": {
+  "source": "results: YEAR ENDED 30 SEPTEMBER 2026",
+  "period": "full year",
+  "status": "verified",
+  "pe": 0.7578156693526725,
+  "pb": 0.3138666967404606,
+  "roe": 41.41728779619535,
+  "eps": 9.566970297926094,
+  "de": 0.10802091445099567,
+  "cr": 0.5496807661612131,
+  "margin": 125.52258934592042,
+  "rev_g": 104.69289164941338,
+  "pat_g": 693.8166311300639,
+  "cash_q": 0.009669621273166801,
+  "eq_assets": 55.40557199211046,
+  "underlying_pbt": -601000000.0,
+  "bank": false,
+  "insurer": false,
+  "check_text": "key figures found in the PDF text ✓",
+  "check_eps": true,
+  "checks": [
+   [
+    "Profitable",
+    true,
+    "positive earnings"
+   ],
+   [
+    "P/E under 10",
+    true,
+    "P/E 0.8x"
+   ],
+   [
+    "P/B under 1.5",
+    true,
+    "P/B 0.3x"
+   ],
+   [
+    "ROE above 15%",
+    true,
+    "ROE 41.4%"
+   ],
+   [
+    "Profit growing faster than inflation (13.9%)",
+    true,
+    "profit +693.8% y/y"
+   ],
+   [
+    "Revenue growing",
+    true,
+    "revenue +104.7% y/y"
+   ],
+   [
+    "Debt under 1x equity",
+    true,
+    "debt/equity 0.11x"
+   ],
+   [
+    "Current ratio above 1",
+    false,
+    "current ratio 0.55x"
+   ],
+   [
+    "Cash backs profit",
+    false,
+    "operating cash flow 0.0x profit"
+   ],
+   [
+    "Profit not reliant on FX or one-offs",
+    false,
+    "underlying profit before tax -₦601.0m vs reported ₦4.8bn"
+   ]
+  ],
+  "score": 7.0,
+  "warnings": [],
+  "flags": [],
+  "mcap": 2821347737.0,
+  "results": {
+   "title": "Audited financial statements for the year ended 30 september 2026",
+   "date": "2026-12-30",
+   "label": "YEAR ENDED 30 SEPTEMBER 2026",
+   "months": 12,
+   "period_end": "2026-09-30",
+   "age_days": 91,
+   "audited": true,
+   "basis": "group",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48571_JOHN_HOLT_PLC.-_QUARTER_5_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf",
+   "rev": 2966000000.0,
+   "rev0": 1449000000.0,
+   "pat": 3723000000.0,
+   "pat0": 469000000.0,
+   "pbt": 4834000000.0,
+   "fx": 95000000.0,
+   "oneoff": 5340000000.0,
+   "eq": 8989000000.0,
+   "assets": 16224000000.0,
+   "debt": 971000000.0,
+   "cash": 697000000.0,
+   "notes": "Significant fair value gain on investment properties included in other operating income.",
+   "evidence": {
+    "revenue": {
+     "page": 21,
+     "line": "Revenue 11 2,966 1,449 2,966 1,449"
+    },
+    "profit_after_tax": {
+     "page": 21,
+     "line": "Profit after tax 3,723 469 1,425 153"
+    },
+    "total_equity": {
+     "page": 24,
+     "line": "Total equity 8,989 5,266 4,089 2,664"
+    },
+    "total_assets": {
+     "page": 23,
+     "line": "Total Asset 16,224 9,740 10,672 6,712"
+    },
+    "total_liabilities": {
+     "page": 24,
+     "line": "Total liabilities 7,235 4,474 6,583 4,048"
+    }
+   }
+  },
+  "filings": [
+   {
+    "title": "Audited financial statements for the year ended 30 september 2026",
+    "date": "2026-12-30"
+   },
+   {
+    "title": "Year end - financial statement for 2026",
+    "date": "2026-10-30"
+   },
+   {
+    "title": "Quarter 3 - financial statement for 2026",
+    "date": "2026-07-30"
+   },
+   {
+    "title": "Resolutions at john holt plc 64th agm",
+    "date": "2026-05-26"
+   }
+  ],
+  "as_of": "2026-12-30"
+ },
+ "FIRSTHOLDCO": {
+  "bank": false,
+  "insurer": false,
+  "checks": [],
+  "warnings": [
+   "couldn't read the latest results (AI busy (last: gemini-flash-lite-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currentl)"
+  ],
+  "flags": [],
+  "mcap": 4597525298144.7,
+  "filings": [
+   {
+    "title": "Directorsdealings",
+    "date": "2026-12-30"
+   },
+   {
+    "title": "Firstholdco - notification on firstbank ceo tenure renewal",
+    "date": "2026-12-23"
+   },
+   {
+    "title": "Directorsdealings",
+    "date": "2026-11-24"
+   },
+   {
+    "title": "Directorsdealings",
+    "date": "2026-11-24"
+   }
+  ],
+  "as_of": "2026-12-30"
+ },
+ "ABBEYBANK": {
+  "source": "results: 9 months to 30 September 2026",
+  "period": "annualised from 9 months",
+  "status": "verified",
+  "pe": 82.73671411764394,
+  "pb": 3.384955782886117,
+  "roe": 4.09123787303545,
+  "eps": 0.08218842230464977,
+  "dy": 1.7647058823529411,
+  "de": 0.09689261789233379,
+  "margin": 7.505738030871699,
+  "rev_g": 120.31108703284067,
+  "pat_g": 55.885482781160015,
+  "cash_q": 99.75336650387739,
+  "eq_assets": 19.63077573325441,
+  "underlying_pbt": 3232547000.0,
+  "cti": 58.97071230504074,
+  "ldr": 4.1993407105673315,
+  "nii_g": 111.59641843197204,
+  "bank": true,
+  "insurer": false,
+  "check_text": "key figures found in the PDF text ✓",
+  "check_eps": false,
+  "checks": [
+   [
+    "Profitable",
+    true,
+    "positive earnings"
+   ],
+   [
+    "P/E under 10",
+    false,
+    "P/E 82.7x"
+   ],
+   [
+    "P/B under 1.5",
+    false,
+    "P/B 3.4x"
+   ],
+   [
+    "ROE above 15%",
+    false,
+    "ROE 4.1%"
+   ],
+   [
+    "Profit growing faster than inflation (13.9%)",
+    true,
+    "profit +55.9% y/y"
+   ],
+   [
+    "Revenue growing",
+    true,
+    "revenue +120.3% y/y"
+   ],
+   [
+    "Cost-to-income under 55%",
+    false,
+    "cost-to-income 59%"
+   ],
+   [
+    "Net interest income growing",
+    true,
+    "net interest income +111.6% y/y"
+   ],
+   [
+    "Equity above 8% of assets",
+    true,
+    "equity/assets 19.6%"
+   ],
+   [
+    "Dividend yield above 5%",
+    false,
+    "yield 1.8%"
+   ]
+  ],
+  "score": 5.0,
+  "warnings": [],
+  "flags": [
+   "reported EPS ₦0.08 differs from profit ÷ shares (₦0.06): the share count may have changed (bonus/rights)"
+  ],
+  "mcap": 249672155249.2,
+  "results": {
+   "title": "Quarter 3 - financial statement for 2026",
+   "date": "2026-10-28",
+   "label": "9 months to 30 September 2026",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "age_days": 91,
+   "audited": false,
+   "basis": "company",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48195_ABBEY_BANK_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+   "rev": 30153637000.0,
+   "rev0": 13686845000.0,
+   "pat": 2263253000.0,
+   "pat0": 1451869000.0,
+   "pbt": 3232547000.0,
+   "fx": null,
+   "oneoff": null,
+   "eq": 73759355000.0,
+   "assets": 375733267000.0,
+   "debt": 7146737000.0,
+   "cash": 10614000.0,
+   "notes": "The Bank obtained final approval from CBN to convert from a mortgage bank to a regional commercial bank on 5 June 2026.",
+   "evidence": {
+    "revenue": {
+     "page": 3,
+     "line": "Gross Earnings 30,153,637 13,686,845 120.31"
+    },
+    "profit_after_tax": {
+     "page": 4,
+     "line": "Profit after tax for the period 2,263,253 1,675,486 1,451,869 641,873"
+    },
+    "total_equity": {
+     "page": 5,
+     "line": "Total Equity 73,759,355 10,787,416"
+    },
+    "total_assets": {
+     "page": 5,
+     "line": "Total Assets 375,733,267 165,828,796"
+    },
+    "total_liabilities": {
+     "page": 5,
+     "line": "301,973,912 155,041,380"
+    }
+   }
+  },
+  "filings": [
+   {
+    "title": "Resolution approving 2027 budget",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Notices of board meeting (bm) - notice",
+    "date": "2026-12-11"
+   },
+   {
+    "title": "Directorsdealings",
+    "date": "2026-11-27"
+   },
+   {
+    "title": "Announcement of new brand identity",
+    "date": "2026-11-27"
+   }
+  ],
+  "as_of": "2026-12-30"
+ }
+}
