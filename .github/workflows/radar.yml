@@ -1,0 +1,75 @@
+name: NGX Radar
+
+on:
+  schedule:
+    - cron: "15 16 * * 1-5"    # 17:15 Lagos, Mon-Fri: record today's prices, analyse, send Telegram
+    - cron: "0 18 * * 1-5"     # 19:00 Lagos: backup run if the first one found data not yet updated
+    - cron: "0 8 * * 6"        # 09:00 Lagos, Saturday: weekly rule tests
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "What to run"
+        type: choice
+        options: [check, seed, daily, report, backtest]
+        default: check
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ngx-radar
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Choose mode
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then MODE="${{ inputs.mode }}"
+          elif [ "${{ github.event.schedule }}" = "0 8 * * 6" ]; then MODE="backtest"
+          else MODE="daily"; fi
+          echo "MODE=$MODE" >> "$GITHUB_ENV"
+          echo "Mode: $MODE"
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Run NGX Radar
+        timeout-minutes: 15
+        env:
+          NGN_API_KEY: ${{ secrets.NGN_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          WATCHLIST_JSON: ${{ secrets.WATCHLIST_JSON }}
+        run: python radar.py "$MODE"
+
+      - name: Full reports for the website
+        if: env.MODE == 'daily' || env.MODE == 'report'
+        timeout-minutes: 18
+        env:
+          NGN_API_KEY: ${{ secrets.NGN_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          WATCHLIST_JSON: ${{ secrets.WATCHLIST_JSON }}
+        run: python analyse.py batch
+
+      - name: Save data and dashboard
+        if: always()
+        run: |
+          git config user.name "ngx-radar-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A data docs
+          if ! git diff --cached --quiet; then
+            git commit -m "NGX Radar: $MODE $(date -u +%F)"
+            for i in 1 2 3; do git pull --rebase -X theirs && git push && break; sleep 5; done
+          fi
