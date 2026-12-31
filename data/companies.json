@@ -4,8 +4,8 @@
   "sector": "OIL AND GAS",
   "hi52": 640.0,
   "lo52": 525.7,
-  "mcap": 70256992904560.0,
-  "date": "2026-12-30"
+  "mcap": 70294630579330.3,
+  "date": "2026-12-31"
  },
  "AIRTELAFRI": {
   "name": "AIRTEL AFRICA PLC",
@@ -13,7 +13,7 @@
   "hi52": 6300.0,
   "lo52": 2497.0,
   "mcap": 23519263742332.8,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "DANGCEM": {
   "name": "DANGOTE CEMENT PLC",
@@ -21,23 +21,23 @@
   "hi52": 1490.0,
   "lo52": 635.0,
   "mcap": 22099300551034.7,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "MTNN": {
   "name": "MTN NIGERIA COMMUNICATIONS PLC",
   "sector": "ICT",
   "hi52": 915.0,
-  "lo52": 506.9,
-  "mcap": 16376536880340.0,
-  "date": "2026-12-30"
+  "lo52": 508.1,
+  "mcap": 16355541320237.0,
+  "date": "2026-12-31"
  },
  "BUAFOODS": {
   "name": "BUA FOODS PLC",
   "sector": "CONSUMER GOODS",
   "hi52": 967.0,
-  "lo52": 759.5,
+  "lo52": 760.6,
   "mcap": 13690800000000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "BUACEMENT": {
   "name": "BUA CEMENT PLC",
@@ -45,7 +45,7 @@
   "hi52": 460.0,
   "lo52": 173.0,
   "mcap": 9820662677400.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "SEPLAT": {
   "name": "SEPLAT ENERGY PLC",
@@ -53,63 +53,63 @@
   "hi52": 16500.0,
   "lo52": 5610.0,
   "mcap": 9550277488734.6,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "HBMNG": {
   "name": "HBM NIGERIA PLC",
   "sector": "INDUSTRIAL GOODS",
   "hi52": 389.9,
   "lo52": 134.0,
-  "mcap": 5557189523745.0,
-  "date": "2026-12-30"
+  "mcap": 5858405303727.7,
+  "date": "2026-12-31"
  },
  "FIRSTHOLDCO": {
   "name": "FIRST HOLDCO PLC",
   "sector": "FINANCIAL SERVICES",
   "hi52": 165.0,
   "lo52": 40.6,
-  "mcap": 4597525298144.7,
-  "date": "2026-12-30"
+  "mcap": 4911302989116.0,
+  "date": "2026-12-31"
  },
  "ARADEL": {
   "name": "ARADEL HOLDINGS PLC",
   "sector": "OIL AND GAS",
   "hi52": 2024.0,
   "lo52": 670.0,
-  "mcap": 4531672667480.0,
-  "date": "2026-12-30"
+  "mcap": 4566431422360.0,
+  "date": "2026-12-31"
  },
  "ZENITHBANK": {
   "name": "ZENITH BANK PLC",
   "sector": "FINANCIAL SERVICES",
   "hi52": 136.9,
   "lo52": 60.0,
-  "mcap": 4435541640108.0,
-  "date": "2026-12-30"
+  "mcap": 4558751130111.0,
+  "date": "2026-12-31"
  },
  "GTCO": {
   "name": "GUARANTY TRUST HOLDING COMPANY PLC",
   "sector": "FINANCIAL SERVICES",
   "hi52": 156.95,
-  "lo52": 88.85,
-  "mcap": 4163071141644.6,
-  "date": "2026-12-30"
+  "lo52": 90.0,
+  "mcap": 4203276394110.0,
+  "date": "2026-12-31"
  },
  "TRANSCOHOT": {
   "name": "TRANSCORP HOTELS PLC",
   "sector": "SERVICES",
-  "hi52": 351.4,
+  "hi52": 386.0,
   "lo52": 174.5,
-  "mcap": 3599224483625.4,
-  "date": "2026-12-30"
+  "mcap": 3953615966646.0,
+  "date": "2026-12-31"
  },
  "STANBIC": {
   "name": "STANBIC IBTC  HOLDINGS PLC",
   "sector": "FINANCIAL SERVICES",
   "hi52": 188.55,
   "lo52": 96.0,
-  "mcap": 2528381310114.0,
-  "date": "2026-12-30"
+  "mcap": 2623791925590.0,
+  "date": "2026-12-31"
  },
  "NESTLE": {
   "name": "NESTLE NIGERIA PLC.",
@@ -117,15 +117,15 @@
   "hi52": 3395.0,
   "lo52": 2153.8,
   "mcap": 2100539067800.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "NB": {
   "name": "NIGERIAN BREWERIES PLC",
   "sector": "CONSUMER GOODS",
   "hi52": 103.0,
   "lo52": 62.05,
-  "mcap": 2091354317100.0,
-  "date": "2026-12-30"
+  "mcap": 2106845830560.0,
+  "date": "2026-12-31"
  },
  "GEREGU": {
   "name": "GEREGU POWER PLC",
@@ -133,23 +133,23 @@
   "hi52": 1019.3,
   "lo52": 825.7,
   "mcap": 2064250000000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "PRESCO": {
   "name": "PRESCO PLC",
   "sector": "AGRICULTURE",
   "hi52": 2315.4,
-  "lo52": 1450.0,
+  "lo52": 1491.2,
   "mcap": 1890816667206.9,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "UBA": {
   "name": "UNITED BANK FOR AFRICA PLC",
   "sector": "FINANCIAL SERVICES",
   "hi52": 55.2,
   "lo52": 35.1,
-  "mcap": 1812043187505.0,
-  "date": "2026-12-30"
+  "mcap": 1858449171575.25,
+  "date": "2026-12-31"
  },
  "TRANSPOWER": {
   "name": "TRANSCORP POWER PLC",
@@ -157,23 +157,23 @@
   "hi52": 306.9,
   "lo52": 178.0,
   "mcap": 1740000000000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "INTBREW": {
   "name": "INTERNATIONAL BREWERIES PLC.",
   "sector": "CONSUMER GOODS",
-  "hi52": 15.95,
+  "hi52": 15.5,
   "lo52": 7.85,
-  "mcap": 1607184697927.3,
-  "date": "2026-12-30"
+  "mcap": 1565111800075.8,
+  "date": "2026-12-31"
  },
  "WEMABANK": {
   "name": "WEMA BANK PLC.",
   "sector": "FINANCIAL SERVICES",
   "hi52": 38.4,
-  "lo52": 18.6,
-  "mcap": 1508469790766.4,
-  "date": "2026-12-30"
+  "lo52": 19.1,
+  "mcap": 1454309306257.5,
+  "date": "2026-12-31"
  },
  "DANGSUGAR": {
   "name": "DANGOTE SUGAR REFINERY PLC",
@@ -181,23 +181,23 @@
   "hi52": 95.8,
   "lo52": 58.6,
   "mcap": 1380695160037.6,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "ACCESSCORP": {
   "name": "ACCESS HOLDINGS PLC",
   "sector": "FINANCIAL SERVICES",
   "hi52": 36.0,
-  "lo52": 20.5,
-  "mcap": 1375707650387.4,
-  "date": "2026-12-30"
+  "lo52": 21.0,
+  "mcap": 1345800962335.5,
+  "date": "2026-12-31"
  },
  "ETI": {
   "name": "ECOBANK TRANSNATIONAL INCORPORATED",
   "sector": "FINANCIAL SERVICES",
   "hi52": 97.4,
-  "lo52": 41.8,
-  "mcap": 1328043661417.55,
-  "date": "2026-12-30"
+  "lo52": 41.9,
+  "mcap": 1321689385525.6,
+  "date": "2026-12-31"
  },
  "FIDELITYBK": {
   "name": "FIDELITY BANK PLC",
@@ -205,15 +205,15 @@
   "hi52": 24.95,
   "lo52": 17.5,
   "mcap": 1269797400000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "OKOMUOIL": {
   "name": "THE OKOMU OIL PALM COMPANY PLC",
   "sector": "AGRICULTURE",
   "hi52": 1765.0,
-  "lo52": 1023.4,
-  "mcap": 976231494000.0,
-  "date": "2026-12-30"
+  "lo52": 921.1,
+  "mcap": 878646501000.0,
+  "date": "2026-12-31"
  },
  "GUINNESS": {
   "name": "GUINNESS NIGERIA PLC",
@@ -221,47 +221,47 @@
   "hi52": 499.0,
   "lo52": 315.0,
   "mcap": 875934089318.1,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "FCMB": {
   "name": "FCMB GROUP PLC.",
   "sector": "FINANCIAL SERVICES",
   "hi52": 14.5,
   "lo52": 9.05,
-  "mcap": 827730145588.7,
-  "date": "2026-12-30"
+  "mcap": 887089279535.3,
+  "date": "2026-12-31"
  },
  "UNILEVER": {
   "name": "UNILEVER NIGERIA PLC.",
   "sector": "CONSUMER GOODS",
   "hi52": 172.0,
   "lo52": 72.0,
-  "mcap": 781320736712.0,
-  "date": "2026-12-30"
+  "mcap": 843941295757.3,
+  "date": "2026-12-31"
  },
  "OANDO": {
   "name": "OANDO PLC",
   "sector": "OIL AND GAS",
-  "hi52": 56.8,
+  "hi52": 61.5,
   "lo52": 31.0,
-  "mcap": 695537528311.95,
-  "date": "2026-12-30"
+  "mcap": 764531867581.5,
+  "date": "2026-12-31"
  },
  "UACN": {
   "name": "UAC OF NIGERIA PLC",
   "sector": "CONGLOMERATES",
   "hi52": 203.95,
-  "lo52": 88.0,
+  "lo52": 90.0,
   "mcap": 535482092865.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "STERLINGNG": {
   "name": "STERLING FINANCIAL HOLDINGS COMPANY PLC",
   "sector": "FINANCIAL SERVICES",
   "hi52": 93.5,
   "lo52": 68.0,
-  "mcap": 492874276653.45,
-  "date": "2026-12-30"
+  "mcap": 513767487825.0,
+  "date": "2026-12-31"
  },
  "NGXGROUP": {
   "name": "NIGERIAN EXCHANGE GROUP PLC",
@@ -269,7 +269,7 @@
   "hi52": 196.9,
   "lo52": 48.86,
   "mcap": 462745710280.8,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "JBERGER": {
   "name": "JULIUS BERGER NIGERIA PLC",
@@ -277,15 +277,15 @@
   "hi52": 315.0,
   "lo52": 152.9,
   "mcap": 447680000000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "NASCON": {
   "name": "NASCON ALLIED INDUSTRIES PLC",
   "sector": "CONSUMER GOODS",
   "hi52": 222.0,
-  "lo52": 105.0,
+  "lo52": 107.5,
   "mcap": 429685916055.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "CUSTODIAN": {
   "name": "CUSTODIAN INVESTMENT PLC",
@@ -293,15 +293,15 @@
   "hi52": 89.95,
   "lo52": 38.9,
   "mcap": 393202621435.75,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "JAIZBANK": {
   "name": "JAIZ BANK PLC",
   "sector": "FINANCIAL SERVICES",
   "hi52": 15.43,
   "lo52": 4.5,
-  "mcap": 387927869888.4,
-  "date": "2026-12-30"
+  "mcap": 383468928855.2,
+  "date": "2026-12-31"
  },
  "TRANSCORP": {
   "name": "TRANSNATIONAL CORPORATION PLC",
@@ -309,15 +309,15 @@
   "hi52": 55.05,
   "lo52": 29.4,
   "mcap": 339410718971.6,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "UCAP": {
   "name": "UNITED CAPITAL PLC",
   "sector": "FINANCIAL SERVICES",
   "hi52": 21.5,
   "lo52": 15.0,
-  "mcap": 323100000000.0,
-  "date": "2026-12-30"
+  "mcap": 306000000000.0,
+  "date": "2026-12-31"
  },
  "NAHCO": {
   "name": "NIGERIAN AVIATION HANDLING COMPANY PLC",
@@ -325,7 +325,7 @@
   "hi52": 258.9,
   "lo52": 108.0,
   "mcap": 311404500000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "BETAGLAS": {
   "name": "BETA GLASS PLC.",
@@ -333,23 +333,23 @@
   "hi52": 598.0,
   "lo52": 370.0,
   "mcap": 306882813600.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "HONYFLOUR": {
   "name": "HONEYWELL FLOUR MILL PLC",
   "sector": "CONSUMER GOODS",
   "hi52": 39.8,
   "lo52": 14.0,
-  "mcap": 276763898264.2,
-  "date": "2026-12-30"
+  "mcap": 277556918030.0,
+  "date": "2026-12-31"
  },
  "FIDSON": {
   "name": "FIDSON HEALTHCARE PLC",
   "sector": "HEALTHCARE",
   "hi52": 136.5,
-  "lo52": 44.5,
+  "lo52": 46.9,
   "mcap": 270000000000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "ABBEYBANK": {
   "name": "ABBEY BANK PLC",
@@ -357,7 +357,7 @@
   "hi52": 16.35,
   "lo52": 5.4,
   "mcap": 249672155249.2,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "PZ": {
   "name": "PZ CUSSONS NIGERIA PLC.",
@@ -365,7 +365,7 @@
   "hi52": 109.45,
   "lo52": 44.0,
   "mcap": 238228622700.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "SKYAVN": {
   "name": "SKYWAY AVIATION HANDLING COMPANY PLC",
@@ -373,7 +373,7 @@
   "hi52": 171.2,
   "lo52": 96.2,
   "mcap": 231732896000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "MECURE": {
   "name": "MECURE INDUSTRIES PLC",
@@ -381,7 +381,7 @@
   "hi52": 104.0,
   "lo52": 54.55,
   "mcap": 224800000000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "NREIT": {
   "name": "NIGERIA REAL ESTATE INV. TRUST FUND",
@@ -389,7 +389,7 @@
   "hi52": 113.0,
   "lo52": 103.0,
   "mcap": 207681482086.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "VITAFOAM": {
   "name": "VITAFOAM NIGERIA PLC",
@@ -397,7 +397,7 @@
   "hi52": 210.0,
   "lo52": 76.67,
   "mcap": 201135725518.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "NIDF": {
   "name": "CHAPEL HILL DENHAM NIG. INFRAS DEBT FUND",
@@ -405,7 +405,7 @@
   "hi52": 163.3,
   "lo52": 113.0,
   "mcap": 189225826296.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "TOTAL": {
   "name": "TOTALENERGIES MARKETING NIGERIA PLC",
@@ -413,7 +413,7 @@
   "hi52": 576.0,
   "lo52": 518.4,
   "mcap": 176008120300.8,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "VFDGROUP": {
   "name": "VFD GROUP PLC",
@@ -421,31 +421,31 @@
   "hi52": 15.0,
   "lo52": 9.5,
   "mcap": 152021892000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "CONOIL": {
   "name": "CONOIL PLC",
   "sector": "OIL AND GAS",
   "hi52": 213.0,
   "lo52": 169.0,
-  "mcap": 144342040336.0,
-  "date": "2026-12-30"
+  "mcap": 129907836302.4,
+  "date": "2026-12-31"
  },
  "AIICO": {
   "name": "AIICO INSURANCE PLC.",
   "sector": "FINANCIAL SERVICES",
   "hi52": 5.21,
   "lo52": 3.34,
-  "mcap": 143492681970.96,
-  "date": "2026-12-30"
+  "mcap": 143858734731.09,
+  "date": "2026-12-31"
  },
  "NEM": {
   "name": "NEM INSURANCE PLC",
   "sector": "FINANCIAL SERVICES",
   "hi52": 36.0,
-  "lo52": 24.1,
-  "mcap": 140461377476.0,
-  "date": "2026-12-30"
+  "lo52": 25.5,
+  "mcap": 145979503019.7,
+  "date": "2026-12-31"
  },
  "CADBURY": {
   "name": "CADBURY NIGERIA PLC.",
@@ -453,7 +453,7 @@
   "hi52": 75.25,
   "lo52": 53.0,
   "mcap": 136817077140.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "ETRANZACT": {
   "name": "E-TRANZACT INTERNATIONAL PLC",
@@ -461,7 +461,7 @@
   "hi52": 26.9,
   "lo52": 11.0,
   "mcap": 128799997424.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "MANSARD": {
   "name": "AXAMANSARD INSURANCE PLC",
@@ -469,15 +469,15 @@
   "hi52": 18.7,
   "lo52": 10.25,
   "mcap": 104400000000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "CHAMPION": {
   "name": "CHAMPION BREWERIES PLC",
   "sector": "CONSUMER GOODS",
   "hi52": 21.15,
   "lo52": 8.0,
-  "mcap": 103611042791.1,
-  "date": "2026-12-30"
+  "mcap": 103044862229.4,
+  "date": "2026-12-31"
  },
  "MOFIREIF": {
   "name": "MOFI REAL ESTATE INVESTMENT FUND",
@@ -485,15 +485,15 @@
   "hi52": null,
   "lo52": null,
   "mcap": 100000000000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "CORNERST": {
   "name": "CORNERSTONE PLC",
   "sector": "FINANCIAL SERVICES",
   "hi52": 7.3,
   "lo52": 3.7,
-  "mcap": 99915159987.5,
-  "date": "2026-12-30"
+  "mcap": 100823479623.75,
+  "date": "2026-12-31"
  },
  "INFINITY": {
   "name": "INFINITY TRUST MORTGAGE BANK PLC",
@@ -501,7 +501,7 @@
   "hi52": 11.25,
   "lo52": 3.5,
   "mcap": 93835028700.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "IKEJAHOTEL": {
   "name": "IKEJA HOTEL PLC",
@@ -509,7 +509,7 @@
   "hi52": 49.05,
   "lo52": 30.3,
   "mcap": 90819448734.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "CAP": {
   "name": "CHEMICAL AND ALLIED PRODUCTS PLC",
@@ -517,15 +517,15 @@
   "hi52": 233.7,
   "lo52": 69.0,
   "mcap": 89622225000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "CONHALLPLC": {
   "name": "CONSOLIDATED HALLMARK HOLDINGS PLC",
   "sector": "FINANCIAL SERVICES",
   "hi52": 9.08,
-  "lo52": 4.2,
-  "mcap": 87262000000.0,
-  "date": "2026-12-30"
+  "lo52": 4.25,
+  "mcap": 86720000000.0,
+  "date": "2026-12-31"
  },
  "ETERNA": {
   "name": "ETERNA PLC.",
@@ -533,15 +533,15 @@
   "hi52": 51.2,
   "lo52": 27.75,
   "mcap": 78156964778.75,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "MAYBAKER": {
   "name": "MAY & BAKER NIGERIA PLC.",
   "sector": "HEALTHCARE",
   "hi52": 52.5,
-  "lo52": 17.8,
-  "mcap": 76427905449.8,
-  "date": "2026-12-30"
+  "lo52": 20.7,
+  "mcap": 75910334984.0,
+  "date": "2026-12-31"
  },
  "WAPIC": {
   "name": "CORONATION INSURANCE PLC",
@@ -549,39 +549,39 @@
   "hi52": 4.06,
   "lo52": 1.94,
   "mcap": 65608198224.8,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "UPDC": {
   "name": "UPDC PLC",
   "sector": "CONSTRUCTION/REAL ESTATE",
   "hi52": 6.5,
   "lo52": 3.1,
-  "mcap": 64959894776.0,
-  "date": "2026-12-30"
+  "mcap": 62175899285.6,
+  "date": "2026-12-31"
  },
  "EUNISELL": {
   "name": "EUNISELL INTERLINKED PLC",
   "sector": "SERVICES",
   "hi52": 209.95,
-  "lo52": 87.9,
+  "lo52": 96.7,
   "mcap": 57725900127.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "MBENEFIT": {
   "name": "MUTUAL BENEFITS ASSURANCE PLC.",
   "sector": "FINANCIAL SERVICES",
   "hi52": 5.95,
   "lo52": 2.5,
-  "mcap": 55169461591.75,
-  "date": "2026-12-30"
+  "mcap": 56774391383.51,
+  "date": "2026-12-31"
  },
  "TIP": {
   "name": "THE INITIATES PLC",
   "sector": "SERVICES",
   "hi52": 42.3,
-  "lo52": 12.5,
-  "mcap": 52600000000.0,
-  "date": "2026-12-30"
+  "lo52": 12.95,
+  "mcap": 53000000000.0,
+  "date": "2026-12-31"
  },
  "LINKASSURE": {
   "name": "LINKAGE ASSURANCE PLC",
@@ -589,55 +589,55 @@
   "hi52": 2.05,
   "lo52": 1.38,
   "mcap": 52360000000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "UPDCREIT": {
   "name": "UPDC REAL ESTATE INVESTMENT TRUST",
   "sector": "CONSTRUCTION/REAL ESTATE",
   "hi52": 26.95,
   "lo52": 6.75,
-  "mcap": 49362985750.0,
-  "date": "2026-12-30"
+  "mcap": 49229572275.0,
+  "date": "2026-12-31"
  },
  "AVACAP": {
   "name": "AVA CAPITAL PLC",
   "sector": "FINANCIAL SERVICES",
   "hi52": 13.0,
   "lo52": 4.45,
-  "mcap": 48500000000.0,
-  "date": "2026-12-30"
+  "mcap": 46500000000.0,
+  "date": "2026-12-31"
  },
  "CWG": {
   "name": "CWG PLC",
   "sector": "ICT",
   "hi52": 25.4,
   "lo52": 15.6,
-  "mcap": 48476666092.8,
-  "date": "2026-12-30"
+  "mcap": 50622768497.95,
+  "date": "2026-12-31"
  },
  "AFRIPRUD": {
   "name": "AFRICA PRUDENTIAL PLC",
   "sector": "FINANCIAL SERVICES",
   "hi52": 19.25,
   "lo52": 10.0,
-  "mcap": 44800000000.0,
-  "date": "2026-12-30"
+  "mcap": 48000000000.0,
+  "date": "2026-12-31"
  },
  "SOVRENINS": {
   "name": "SOVEREIGN TRUST INSURANCE PLC",
   "sector": "FINANCIAL SERVICES",
-  "hi52": 3.99,
+  "hi52": 3.92,
   "lo52": 1.59,
-  "mcap": 44190927335.28,
-  "date": "2026-12-30"
+  "mcap": 48375674242.03,
+  "date": "2026-12-31"
  },
  "ELLAHLAKES": {
   "name": "ELLAH LAKES PLC.",
   "sector": "AGRICULTURE",
   "hi52": 18.35,
   "lo52": 6.35,
-  "mcap": 43077731578.8,
-  "date": "2026-12-30"
+  "mcap": 42772215752.0,
+  "date": "2026-12-31"
  },
  "BERGER": {
   "name": "BERGER PAINTS PLC",
@@ -645,71 +645,71 @@
   "hi52": 168.95,
   "lo52": 45.0,
   "mcap": 42633029053.7,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "NEIMETH": {
   "name": "NEIMETH INTERNATIONAL PHARMACEUTICALS PLC",
   "sector": "HEALTHCARE",
   "hi52": 16.15,
   "lo52": 5.75,
-  "mcap": 36382433508.9,
-  "date": "2026-12-30"
+  "mcap": 34184836854.0,
+  "date": "2026-12-31"
  },
  "LASACO": {
   "name": "LASACO ASSURANCE PLC.",
   "sector": "FINANCIAL SERVICES",
   "hi52": 2.99,
   "lo52": 1.6,
-  "mcap": 35356638877.74,
-  "date": "2026-12-30"
+  "mcap": 38607824061.9,
+  "date": "2026-12-31"
  },
  "JAPAULGOLD": {
   "name": "JAPAUL GOLD & VENTURES PLC",
   "sector": "OIL AND GAS",
   "hi52": 4.49,
   "lo52": 2.17,
-  "mcap": 34515738152.72,
-  "date": "2026-12-30"
+  "mcap": 37368278495.92,
+  "date": "2026-12-31"
  },
  "INTENEGINS": {
   "name": "INTERNATIONAL ENERGY INSURANCE PLC",
   "sector": "FINANCIAL SERVICES",
   "hi52": 9.64,
   "lo52": 1.59,
-  "mcap": 33040374596.17,
-  "date": "2026-12-30"
+  "mcap": 32385183031.94,
+  "date": "2026-12-31"
  },
  "VERITASKAP": {
   "name": "VERITAS KAPITAL ASSURANCE PLC",
   "sector": "FINANCIAL SERVICES",
   "hi52": 2.64,
   "lo52": 0.86,
-  "mcap": 28866666666.0,
-  "date": "2026-12-30"
+  "mcap": 29155333332.66,
+  "date": "2026-12-31"
  },
  "LIVESTOCK": {
   "name": "LIVESTOCK FEEDS PLC.",
   "sector": "AGRICULTURE",
   "hi52": 20.45,
-  "lo52": 5.65,
+  "lo52": 5.85,
   "mcap": 28199994529.2,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "CHAMS": {
   "name": "CHAMS HOLDING COMPANY PLC",
   "sector": "ICT",
   "hi52": 5.45,
   "lo52": 2.8,
-  "mcap": 27900000000.0,
-  "date": "2026-12-30"
+  "mcap": 28350000000.0,
+  "date": "2026-12-31"
  },
  "FTGINSURE": {
   "name": "FORTIS GLOBAL INSURANCE PLC",
   "sector": "FINANCIAL SERVICES",
   "hi52": 6.52,
   "lo52": 0.8,
-  "mcap": 27341636470.5,
-  "date": "2026-12-30"
+  "mcap": 29528967388.14,
+  "date": "2026-12-31"
  },
  "NPFMCRFBK": {
   "name": "NPF MICROFINANCE BANK PLC",
@@ -717,15 +717,15 @@
   "hi52": 8.0,
   "lo52": 3.55,
   "mcap": 26968295506.5,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "FTNCOCOA": {
   "name": "FTN COCOA PROCESSORS PLC",
   "sector": "AGRICULTURE",
   "hi52": 11.95,
   "lo52": 4.9,
-  "mcap": 26052000000.0,
-  "date": "2026-12-30"
+  "mcap": 26130000000.0,
+  "date": "2026-12-31"
  },
  "SUNUASSUR": {
   "name": "SUNU ASSURANCES NIGERIA PLC.",
@@ -733,7 +733,7 @@
   "hi52": 5.5,
   "lo52": 2.5,
   "mcap": 24052561427.7,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "PRESTIGE": {
   "name": "PRESTIGE ASSURANCE PLC",
@@ -741,7 +741,7 @@
   "hi52": 2.1,
   "lo52": 1.18,
   "mcap": 21402075415.46,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "IMG": {
   "name": "INDUSTRIAL & MEDICAL GASES NIGERIA PLC",
@@ -749,7 +749,7 @@
   "hi52": 47.0,
   "lo52": 27.65,
   "mcap": 19752330940.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "SCOA": {
   "name": "SCOA NIGERIA PLC",
@@ -757,7 +757,7 @@
   "hi52": 38.15,
   "lo52": 7.8,
   "mcap": 19332313533.75,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "UNITYBNK": {
   "name": "UNITY BANK PLC",
@@ -765,7 +765,7 @@
   "hi52": null,
   "lo52": null,
   "mcap": 17650900292.42,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "UHREIT": {
   "name": "UH REAL ESTATE INVESTMENT TRUST",
@@ -773,7 +773,7 @@
   "hi52": 94.85,
   "lo52": 51.85,
   "mcap": 17501384670.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "NCR": {
   "name": "NCR (NIGERIA) PLC.",
@@ -781,7 +781,7 @@
   "hi52": 199.0,
   "lo52": 79.95,
   "mcap": 17409600000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "ZICHIS": {
   "name": "ZICHIS AGRO ALLIED INDUSTRIES PLC",
@@ -789,7 +789,7 @@
   "hi52": 42.5,
   "lo52": 1.0,
   "mcap": 16800000000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "CUTIX": {
   "name": "CUTIX PLC.",
@@ -797,7 +797,7 @@
   "hi52": 4.19,
   "lo52": 2.0,
   "mcap": 16063256877.12,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "CILEASING": {
   "name": "C & I LEASING PLC.",
@@ -805,15 +805,15 @@
   "hi52": 8.8,
   "lo52": 4.7,
   "mcap": 15922315503.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "TANTALIZER": {
   "name": "TANTALIZERS PLC",
   "sector": "SERVICES",
   "hi52": 6.25,
   "lo52": 2.42,
-  "mcap": 15900000000.0,
-  "date": "2026-12-30"
+  "mcap": 16000000000.0,
+  "date": "2026-12-31"
  },
  "REGALINS": {
   "name": "REGENCY ALLIANCE INSURANCE PLC",
@@ -821,7 +821,7 @@
   "hi52": 1.34,
   "lo52": 0.6,
   "mcap": 15878152866.77,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "ASOSAVINGS": {
   "name": "ASO SAVINGS AND LOANS PLC",
@@ -829,15 +829,15 @@
   "hi52": 1.13,
   "lo52": 0.55,
   "mcap": 15773655167.07,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "GUINEAINS": {
   "name": "GUINEA INSURANCE PLC.",
   "sector": "FINANCIAL SERVICES",
   "hi52": 1.72,
   "lo52": 0.66,
-  "mcap": 14489083970.25,
-  "date": "2026-12-30"
+  "mcap": 15885622184.25,
+  "date": "2026-12-31"
  },
  "CAVERTON": {
   "name": "CAVERTON OFFSHORE SUPPORT GROUP PLC",
@@ -845,7 +845,7 @@
   "hi52": 8.45,
   "lo52": 3.05,
   "mcap": 14239666437.5,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "NNFM": {
   "name": "NORTHERN NIGERIA FLOUR MILLS PLC",
@@ -853,7 +853,7 @@
   "hi52": 82.25,
   "lo52": 74.05,
   "mcap": 14149080000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "CNIF": {
   "name": "CORONATION INFRASTRUCTURE FUND",
@@ -861,23 +861,23 @@
   "hi52": 154.3,
   "lo52": 110.0,
   "mcap": 13562970000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "MORISON": {
   "name": "MORISON INDUSTRIES PLC.",
   "sector": "HEALTHCARE",
   "hi52": 13.27,
-  "lo52": 5.15,
-  "mcap": 12936800000.0,
-  "date": "2026-12-30"
+  "lo52": 5.66,
+  "mcap": 14192800000.0,
+  "date": "2026-12-31"
  },
  "ABCTRANS": {
   "name": "ABC TRANSPORT PLC",
   "sector": "SERVICES",
   "hi52": 9.97,
-  "lo52": 3.59,
+  "lo52": 3.82,
   "mcap": 12680895402.2,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "UNIVINSURE": {
   "name": "UNIVERSAL INSURANCE PLC",
@@ -885,31 +885,31 @@
   "hi52": 1.74,
   "lo52": 0.75,
   "mcap": 12320000000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "LIVINGTRUST": {
   "name": "LIVINGTRUST MORTGAGE BANK PLC",
   "sector": "FINANCIAL SERVICES",
   "hi52": 6.55,
   "lo52": 2.33,
-  "mcap": 12200000000.0,
-  "date": "2026-12-30"
+  "mcap": 13400000000.0,
+  "date": "2026-12-31"
  },
  "DAARCOMM": {
   "name": "DAAR COMMUNICATIONS PLC",
   "sector": "SERVICES",
   "hi52": 3.0,
   "lo52": 0.89,
-  "mcap": 10480000000.0,
-  "date": "2026-12-30"
+  "mcap": 10000000000.0,
+  "date": "2026-12-31"
  },
  "RTBRISCOE": {
   "name": "R. T. BRISCOE (NIGERIA) PLC",
   "sector": "SERVICES",
   "hi52": 19.16,
-  "lo52": 3.15,
+  "lo52": 3.49,
   "mcap": 10116627681.6,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "MULTITREX": {
   "name": "MULTI-TREX INTEGRATED FOODS PLC",
@@ -917,7 +917,7 @@
   "hi52": 0.79,
   "lo52": 0.39,
   "mcap": 9788205987.19,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "REDSTAREX": {
   "name": "RED STAR EXPRESS PLC",
@@ -925,15 +925,15 @@
   "hi52": 38.25,
   "lo52": 9.5,
   "mcap": 9067021587.5,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "CMFC": {
   "name": "CRITICAL MINERALS FINANCING CORP PLC",
   "sector": "FINANCIAL SERVICES",
   "hi52": 11.47,
-  "lo52": 1.75,
-  "mcap": 8479812854.7,
-  "date": "2026-12-30"
+  "lo52": 1.78,
+  "mcap": 8377027244.34,
+  "date": "2026-12-31"
  },
  "CHELLARAM": {
   "name": "CHELLARAMS PLC.",
@@ -941,7 +941,7 @@
   "hi52": 13.2,
   "lo52": 9.7,
   "mcap": 8458222500.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "SFSREIT": {
   "name": "SFS REAL ESTATE INVESTMENT TRUST",
@@ -949,15 +949,15 @@
   "hi52": null,
   "lo52": null,
   "mcap": 8375000000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "HMCALL": {
   "name": "HALDANE MCCALL PLC",
   "sector": "CONSTRUCTION/REAL ESTATE",
   "hi52": 4.69,
   "lo52": 2.5,
-  "mcap": 8179640000.0,
-  "date": "2026-12-30"
+  "mcap": 8335740000.0,
+  "date": "2026-12-31"
  },
  "ROYALEX": {
   "name": "ROYAL EXCHANGE PLC.",
@@ -965,15 +965,15 @@
   "hi52": 2.59,
   "lo52": 0.83,
   "mcap": 8101364961.2,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "MEYER": {
   "name": "MEYER PLC.",
   "sector": "INDUSTRIAL GOODS",
   "hi52": 24.95,
-  "lo52": 11.8,
+  "lo52": 12.95,
   "mcap": 7864095495.4,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "RONCHESS": {
   "name": "RONCHESS GLOBAL RESOURCES PLC",
@@ -981,15 +981,15 @@
   "hi52": null,
   "lo52": null,
   "mcap": 7371000000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "LEGENDINT": {
   "name": "LEGEND INTERNET PLC",
   "sector": "ICT",
   "hi52": 8.77,
   "lo52": 2.7,
-  "mcap": 7200000000.0,
-  "date": "2026-12-30"
+  "mcap": 6600000000.0,
+  "date": "2026-12-31"
  },
  "GOLDBREW": {
   "name": "GOLDEN GUINEA BREWERIES PLC",
@@ -997,7 +997,7 @@
   "hi52": null,
   "lo52": null,
   "mcap": 7123679813.5,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "LEARNAFRCA": {
   "name": "LEARN AFRICA PLC",
@@ -1005,7 +1005,7 @@
   "hi52": 14.35,
   "lo52": 5.95,
   "mcap": 6518752500.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "MULTIVERSE": {
   "name": "MULTIVERSE MINING AND EXPLORATION PLC",
@@ -1013,7 +1013,7 @@
   "hi52": 28.25,
   "lo52": 12.1,
   "mcap": 5860165685.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "UNIONDICON": {
   "name": "UNION DICON SALT PLC.",
@@ -1021,15 +1021,15 @@
   "hi52": 23.75,
   "lo52": 6.3,
   "mcap": 5849604400.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "MCNICHOLS": {
   "name": "MCNICHOLS CONSOLIDATED PLC",
   "sector": "CONSUMER GOODS",
   "hi52": 9.6,
-  "lo52": 2.91,
-  "mcap": 5304767362.75,
-  "date": "2026-12-30"
+  "lo52": 3.0,
+  "mcap": 5248927706.3,
+  "date": "2026-12-31"
  },
  "STACO": {
   "name": "STACO INSURANCE PLC",
@@ -1037,7 +1037,7 @@
   "hi52": null,
   "lo52": null,
   "mcap": 4483722052.32,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "AFRINSURE": {
   "name": "AFRICAN ALLIANCE INSURANCE PLC",
@@ -1045,15 +1045,15 @@
   "hi52": null,
   "lo52": null,
   "mcap": 4117000000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "ACADEMY": {
   "name": "ACADEMY PRESS PLC.",
   "sector": "SERVICES",
   "hi52": 9.3,
   "lo52": 3.75,
-  "mcap": 4082400000.0,
-  "date": "2026-12-30"
+  "mcap": 4490640000.0,
+  "date": "2026-12-31"
  },
  "AVAIF": {
   "name": "AVA INFRASTRUCTURE FUND",
@@ -1061,7 +1061,7 @@
   "hi52": null,
   "lo52": null,
   "mcap": 4075000000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "PREMPAINTS": {
   "name": "PREMIER PAINTS PLC.",
@@ -1069,15 +1069,15 @@
   "hi52": 37.5,
   "lo52": 11.0,
   "mcap": 3739200000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "OMATEK": {
   "name": "OMATEK VENTURES PLC",
   "sector": "ICT",
   "hi52": 3.5,
-  "lo52": 1.05,
+  "lo52": 1.13,
   "mcap": 3706654734.72,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "NSLTECH": {
   "name": "SECURE ELECTRONIC TECHNOLOGY PLC",
@@ -1085,7 +1085,7 @@
   "hi52": 2.19,
   "lo52": 0.53,
   "mcap": 3041031600.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "EKOCORP": {
   "name": "EKOCORP PLC.",
@@ -1093,15 +1093,15 @@
   "hi52": null,
   "lo52": null,
   "mcap": 2891885266.4,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "JOHNHOLT": {
   "name": "JOHN HOLT PLC.",
   "sector": "CONGLOMERATES",
   "hi52": 18.95,
   "lo52": 5.35,
-  "mcap": 2821347737.0,
-  "date": "2026-12-30"
+  "mcap": 3093753725.4,
+  "date": "2026-12-31"
  },
  "TRIPPLEG": {
   "name": "TRIPPLE GEE AND COMPANY PLC.",
@@ -1109,7 +1109,7 @@
   "hi52": 7.7,
   "lo52": 2.3,
   "mcap": 2573756640.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "ENAMELWA": {
   "name": "NIGERIAN ENAMELWARE PLC.",
@@ -1117,7 +1117,7 @@
   "hi52": 40.7,
   "lo52": 33.0,
   "mcap": 2509049400.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "AUSTINLAZ": {
   "name": "AUSTIN LAZ & COMPANY PLC",
@@ -1125,7 +1125,7 @@
   "hi52": 5.94,
   "lo52": 1.99,
   "mcap": 2375692000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "ALEX": {
   "name": "ALUMINIUM EXTRUSION INDUSTRIES PLC",
@@ -1133,7 +1133,7 @@
   "hi52": 24.1,
   "lo52": 9.0,
   "mcap": 2177564400.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "UPL": {
   "name": "UNIVERSITY PRESS PLC.",
@@ -1141,7 +1141,7 @@
   "hi52": 6.6,
   "lo52": 4.0,
   "mcap": 2113906569.6,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "TRANSEXPR": {
   "name": "TRANS-NATIONWIDE EXPRESS PLC.",
@@ -1149,7 +1149,7 @@
   "hi52": 8.71,
   "lo52": 2.07,
   "mcap": 1939339119.78,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "JULI": {
   "name": "JULI PLC.",
@@ -1157,7 +1157,7 @@
   "hi52": 7.26,
   "lo52": 6.55,
   "mcap": 1310000000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "AFROMEDIA": {
   "name": "AFROMEDIA PLC",
@@ -1165,7 +1165,7 @@
   "hi52": null,
   "lo52": null,
   "mcap": 1065371276.64,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "DUNLOP": {
   "name": "DN TYRE & RUBBER PLC",
@@ -1173,7 +1173,7 @@
   "hi52": null,
   "lo52": null,
   "mcap": 954533842.4,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "THOMASWY": {
   "name": "THOMAS WYATT NIGERIA PLC.",
@@ -1181,7 +1181,7 @@
   "hi52": 4.49,
   "lo52": 2.1,
   "mcap": 891000000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "PHARMDEKO": {
   "name": "PHARMA-DEKO PLC.",
@@ -1189,7 +1189,7 @@
   "hi52": null,
   "lo52": null,
   "mcap": 396780040.02,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "VANLEER": {
   "name": "GREIF NIGERIA PLC",
@@ -1197,7 +1197,7 @@
   "hi52": null,
   "lo52": null,
   "mcap": 232388000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "BAPLC": {
   "name": "BRICLINKS AFRICA PLC",
@@ -1205,7 +1205,7 @@
   "hi52": null,
   "lo52": null,
   "mcap": 62500000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  },
  "SMURFIT": {
   "name": "SMART PRODUCTS NIGERIA PLC",
@@ -1213,6 +1213,6 @@
   "hi52": 0.72,
   "lo52": 0.22,
   "mcap": 32400000.0,
-  "date": "2026-12-30"
+  "date": "2026-12-31"
  }
 }

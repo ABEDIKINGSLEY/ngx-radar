@@ -21,7 +21,7 @@
   "problems": [],
   "tries": 0,
   "next_try": null,
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
  },
  "https://doclib.ngxgroup.com/Financial_NewsDocs/48571_JOHN_HOLT_PLC.-_QUARTER_5_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf": {
   "sym": "JOHNHOLT",
@@ -37,11 +37,14 @@
  "https://doclib.ngxgroup.com/Financial_NewsDocs/48134_FIRST_HOLDCO_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf": {
   "sym": "FIRSTHOLDCO",
   "title": "Quarter 3 - financial statement for 2026",
-  "tries": 1,
+  "tries": 0,
   "error": "AI busy (last: gemini-flash-lite-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Sp",
-  "status": "failed_retry",
-  "next_try": "2026-12-31",
-  "updated": "2026-12-30"
+  "status": "verified",
+  "next_try": null,
+  "updated": "2026-12-31",
+  "period": "Period ended 30 September 2026",
+  "sha": "88b973d30a37ec99",
+  "problems": []
  },
  "https://doclib.ngxgroup.com/Financial_NewsDocs/48195_ABBEY_BANK_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf": {
   "sym": "ABBEYBANK",
@@ -53,5 +56,60 @@
   "tries": 0,
   "next_try": null,
   "updated": "2026-12-30"
+ },
+ "https://doclib.ngxgroup.com/Financial_NewsDocs/JOHN_HOLT_PLC_-_CONSOLIDATED_2026_UPDATED_AFS.pdf": {
+  "sym": "JOHNHOLT",
+  "title": "Audited financial statements for the year ended 30 september 2026",
+  "period": "year ended 30 September 2026",
+  "sha": "656571a598bc99de",
+  "status": "verified",
+  "problems": [],
+  "tries": 0,
+  "next_try": null,
+  "updated": "2026-12-31"
+ },
+ "https://doclib.ngxgroup.com/Financial_NewsDocs/48586_MULTI-TREX_INTEGRATED_FOODS_PLC-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2027_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf": {
+  "sym": "MULTITREX",
+  "title": "Quarter 2 - financial statement for 2027",
+  "period": "Quarter 2 (6 Months) Ended 31st October, 2026",
+  "sha": "527f75e593f20ff7",
+  "status": "rejected",
+  "problems": [
+   "market value vs revenue is implausible: the unit was probably misread"
+  ],
+  "tries": 0,
+  "next_try": null,
+  "updated": "2026-12-31"
+ },
+ "https://doclib.ngxgroup.com/Financial_NewsDocs/48424_UNITED_BANK_FOR_AFRICA_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_NOVEMBER_2026.pdf": {
+  "sym": "UBA",
+  "title": "Quarter 3 - financial statement for 2026",
+  "period": "9 months to 30 September 2026",
+  "sha": "b522c6b51d34f40a",
+  "status": "partly verified",
+  "problems": [],
+  "tries": 0,
+  "next_try": null,
+  "updated": "2026-12-31"
+ },
+ "https://doclib.ngxgroup.com/Financial_NewsDocs/DPRP_-_3RD_QUARTER_2026_UNAUDITED_FINANCIAL_STATEMENTS.pdf": {
+  "sym": "DANGREF",
+  "title": "Unaudited financial statements for the period ended 30 september 2026",
+  "tries": 1,
+  "error": "AI busy (last: gemini-flash-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes ",
+  "status": "failed_retry",
+  "next_try": "2027-01-01",
+  "updated": "2026-12-31"
+ },
+ "https://doclib.ngxgroup.com/Financial_NewsDocs/48281_OANDO_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf": {
+  "sym": "OANDO",
+  "title": "Quarter 3 - financial statement for 2026",
+  "period": "Nine months ended 30 September 2026",
+  "sha": "adfb5555547b821d",
+  "status": "verified",
+  "problems": [],
+  "tries": 0,
+  "next_try": null,
+  "updated": "2026-12-31"
  }
 }

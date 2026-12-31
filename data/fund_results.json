@@ -133,7 +133,7 @@
    "label": "six months ended 30 November 2026",
    "months": 6,
    "period_end": "2026-11-30",
-   "age_days": 30,
+   "age_days": 31,
    "audited": false,
    "basis": "group",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48541_PZ_CUSSONS_NIGERIA_PLC-PZCN-_Q2_FY27_MARKET_ANNOUNCEMENT_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
@@ -182,14 +182,14 @@
     "date": "2026-12-08"
    }
   ],
-  "as_of": "2026-12-30"
+  "as_of": "2026-12-31"
  },
  "JOHNHOLT": {
-  "source": "results: YEAR ENDED 30 SEPTEMBER 2026",
+  "source": "results: year ended 30 September 2026",
   "period": "full year",
   "status": "verified",
-  "pe": 0.7578156693526725,
-  "pb": 0.3138666967404606,
+  "pe": 0.8309840788074134,
+  "pb": 0.3441710674602292,
   "roe": 41.41728779619535,
   "eps": 9.566970297926094,
   "de": 0.10802091445099567,
@@ -259,17 +259,17 @@
   "score": 7.0,
   "warnings": [],
   "flags": [],
-  "mcap": 2821347737.0,
+  "mcap": 3093753725.4,
   "results": {
    "title": "Audited financial statements for the year ended 30 september 2026",
    "date": "2026-12-30",
-   "label": "YEAR ENDED 30 SEPTEMBER 2026",
+   "label": "year ended 30 September 2026",
    "months": 12,
    "period_end": "2026-09-30",
-   "age_days": 91,
+   "age_days": 92,
    "audited": true,
    "basis": "group",
-   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48571_JOHN_HOLT_PLC.-_QUARTER_5_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/JOHN_HOLT_PLC_-_CONSOLIDATED_2026_UPDATED_AFS.pdf",
    "rev": 2966000000.0,
    "rev0": 1449000000.0,
    "pat": 3723000000.0,
@@ -281,31 +281,35 @@
    "assets": 16224000000.0,
    "debt": 971000000.0,
    "cash": 697000000.0,
-   "notes": "Significant fair value gain on investment properties included in other operating income.",
+   "notes": "Significant fair value gain on investment properties of N5,340 million substantially boosted profit for the year.",
    "evidence": {
     "revenue": {
-     "page": 21,
+     "page": 22,
      "line": "Revenue 11 2,966 1,449 2,966 1,449"
     },
     "profit_after_tax": {
-     "page": 21,
+     "page": 22,
      "line": "Profit after tax 3,723 469 1,425 153"
     },
     "total_equity": {
-     "page": 24,
+     "page": 25,
      "line": "Total equity 8,989 5,266 4,089 2,664"
     },
     "total_assets": {
-     "page": 23,
+     "page": 24,
      "line": "Total Asset 16,224 9,740 10,672 6,712"
     },
     "total_liabilities": {
-     "page": 24,
+     "page": 25,
      "line": "Total liabilities 7,235 4,474 6,583 4,048"
     }
    }
   },
   "filings": [
+   {
+    "title": "Audited financial statements for the year ended 30 september 2026",
+    "date": "2026-12-30"
+   },
    {
     "title": "Audited financial statements for the year ended 30 september 2026",
     "date": "2026-12-30"
@@ -317,24 +321,132 @@
    {
     "title": "Quarter 3 - financial statement for 2026",
     "date": "2026-07-30"
-   },
-   {
-    "title": "Resolutions at john holt plc 64th agm",
-    "date": "2026-05-26"
    }
   ],
-  "as_of": "2026-12-30"
+  "as_of": "2026-12-31"
  },
  "FIRSTHOLDCO": {
-  "bank": false,
+  "source": "results: Period ended 30 September 2026",
+  "period": "annualised from 9 months",
+  "status": "verified",
+  "pe": 4.9916688577253785,
+  "pb": 1.2943225384328938,
+  "roe": 25.929655498475817,
+  "eps": 21.636050603167178,
+  "de": 0.3139135437450603,
+  "margin": 35.254601838107604,
+  "rev_g": -8.691716636610547,
+  "pat_g": 65.49893580993947,
+  "cash_q": -0.42270420435681133,
+  "eq_assets": 11.785658688545405,
+  "underlying_pbt": 824999000000.0,
+  "ldr": 41.002968380991625,
+  "nii_g": -16.023758844925084,
+  "bank": true,
   "insurer": false,
-  "checks": [],
-  "warnings": [
-   "couldn't read the latest results (AI busy (last: gemini-flash-lite-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currentl)"
+  "check_text": "key figures found in the PDF text ✓",
+  "check_eps": true,
+  "checks": [
+   [
+    "Profitable",
+    true,
+    "positive earnings"
+   ],
+   [
+    "P/E under 10",
+    true,
+    "P/E 5.0x"
+   ],
+   [
+    "P/B under 1.5",
+    true,
+    "P/B 1.3x"
+   ],
+   [
+    "ROE above 15%",
+    true,
+    "ROE 25.9%"
+   ],
+   [
+    "Profit growing faster than inflation (13.9%)",
+    true,
+    "profit +65.5% y/y"
+   ],
+   [
+    "Revenue growing",
+    false,
+    "revenue -8.7% y/y"
+   ],
+   [
+    "Net interest income growing",
+    false,
+    "net interest income -16.0% y/y"
+   ],
+   [
+    "Equity above 8% of assets",
+    true,
+    "equity/assets 11.8%"
+   ],
+   [
+    "Profit not reliant on FX or one-offs",
+    true,
+    "underlying profit before tax ₦825.0bn vs reported ₦911.2bn"
+   ]
   ],
+  "score": 7.8,
+  "warnings": [],
   "flags": [],
-  "mcap": 4597525298144.7,
+  "mcap": 4911302989116.0,
+  "results": {
+   "title": "Quarter 3 - financial statement for 2026",
+   "date": "2026-10-23",
+   "label": "Period ended 30 September 2026",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "age_days": 92,
+   "audited": false,
+   "basis": "group",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48134_FIRST_HOLDCO_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+   "rev": 2093131000000.0,
+   "rev0": 2292378000000.0,
+   "pat": 737925000000.0,
+   "pat0": 445879000000.0,
+   "pbt": 911241000000.0,
+   "fx": 86242000000.0,
+   "oneoff": null,
+   "eq": 3794497000000.0,
+   "assets": 32195884000000.0,
+   "debt": 1191144000000.0,
+   "cash": 3491086000000.0,
+   "notes": "Consolidated financial statements for the period ended 30 September 2026.",
+   "evidence": {
+    "revenue": {
+     "page": 5,
+     "line": "Interest income 4 695,081 2,093,131 854,969 2,292,378"
+    },
+    "profit_after_tax": {
+     "page": 5,
+     "line": "PROFIT FOR THE PERIOD 218,320 744,450 161,096 450,868"
+    },
+    "total_equity": {
+     "page": 9,
+     "line": "Total equity 3,861,523 3,301,365 625,032 545,861"
+    },
+    "total_assets": {
+     "page": 9,
+     "line": "Total assets 32,195,884 27,250,935 815,254 560,019"
+    },
+    "total_liabilities": {
+     "page": 9,
+     "line": "Total liabilities 28,334,361 23,949,570 190,222 14,158"
+    }
+   }
+  },
   "filings": [
+   {
+    "title": "Notices of board meeting (bm) - notice",
+    "date": "2026-12-31"
+   },
    {
     "title": "Directorsdealings",
     "date": "2026-12-30"
@@ -346,13 +458,9 @@
    {
     "title": "Directorsdealings",
     "date": "2026-11-24"
-   },
-   {
-    "title": "Directorsdealings",
-    "date": "2026-11-24"
    }
   ],
-  "as_of": "2026-12-30"
+  "as_of": "2026-12-31"
  },
  "ABBEYBANK": {
   "source": "results: 9 months to 30 September 2026",
@@ -499,5 +607,386 @@
    }
   ],
   "as_of": "2026-12-30"
+ },
+ "MULTITREX": {
+  "status": "rejected",
+  "bank": false,
+  "insurer": false,
+  "check_text": "key figures found in the PDF text ✓",
+  "check_eps": true,
+  "checks": [],
+  "warnings": [
+   "figures not used: market value vs revenue is implausible: the unit was probably misread"
+  ],
+  "flags": [],
+  "mcap": 9788205987.19,
+  "results": {
+   "title": "Quarter 2 - financial statement for 2027",
+   "date": "2026-12-30",
+   "label": "Quarter 2 (6 Months) Ended 31st October, 2026",
+   "months": 6,
+   "period_end": "2026-10-31",
+   "age_days": 61,
+   "audited": false,
+   "basis": "company",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48586_MULTI-TREX_INTEGRATED_FOODS_PLC-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2027_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf",
+   "rev": 22979000.0,
+   "rev0": null,
+   "pat": -416223000.0,
+   "pat0": null,
+   "pbt": -397740000.0,
+   "fx": 488274000.0,
+   "oneoff": 595898000.0,
+   "eq": 11410535000.0,
+   "assets": 31413186000.0,
+   "debt": 19890900000.0,
+   "cash": 2429642000.0,
+   "notes": "Company reported a net loss for the period, secured a US$15 million trade finance facility, and settled its NEXIM Bank loan.",
+   "evidence": {
+    "revenue": {
+     "page": 8,
+     "line": "TURNOVER 17 22,979 3,109,441"
+    },
+    "profit_after_tax": {
+     "page": 8,
+     "line": "PROFIT / (LOSS) AFTER TAXATION (416,223) (897,058)"
+    },
+    "total_equity": {
+     "page": 9,
+     "line": "EQUITY 11,410,535 7,580,353"
+    },
+    "total_assets": {
+     "page": 9,
+     "line": "TOTAL ASSETS 31,413,186 13,746,524"
+    },
+    "total_liabilities": {
+     "page": 9,
+     "line": "TOTAL LIABILITIES 20,002,651 2,816,171"
+    }
+   }
+  },
+  "filings": [
+   {
+    "title": "Quarter 2 - financial statement for 2027",
+    "date": "2026-12-30"
+   },
+   {
+    "title": "Quarter 1 - financial statement for 2027",
+    "date": "2026-12-14"
+   },
+   {
+    "title": "Quarter 5 - financial statement for 2026",
+    "date": "2026-11-20"
+   },
+   {
+    "title": "Announcement on delay in filing 2026 afs",
+    "date": "2026-11-02"
+   }
+  ],
+  "as_of": "2026-12-31"
+ },
+ "UBA": {
+  "source": "results: 9 months to 30 September 2026",
+  "period": "annualised from 9 months",
+  "status": "partly verified",
+  "pe": 3.6807582052525274,
+  "pb": 0.43472840990437117,
+  "roe": 11.810838573530955,
+  "eps": 11.42427664495692,
+  "de": 0.1993716441253568,
+  "margin": 14.915446236063614,
+  "rev_g": 2.833361348452046,
+  "pat_g": -26.242657026660645,
+  "cash_q": 5.084255391066911,
+  "eq_assets": 12.22753614988979,
+  "underlying_pbt": 480428000000.0,
+  "cti": 53.57129593356264,
+  "ldr": 30.26379530183171,
+  "nii_g": 2.7014756936966533,
+  "bank": true,
+  "insurer": false,
+  "check_text": "key figures found in the PDF text ✓",
+  "check_eps": true,
+  "checks": [
+   [
+    "Profitable",
+    true,
+    "positive earnings"
+   ],
+   [
+    "P/E under 10",
+    true,
+    "P/E 3.7x"
+   ],
+   [
+    "P/B under 1.5",
+    true,
+    "P/B 0.4x"
+   ],
+   [
+    "ROE above 15%",
+    false,
+    "ROE 11.8%"
+   ],
+   [
+    "Profit growing faster than inflation (13.9%)",
+    false,
+    "profit -26.2% y/y"
+   ],
+   [
+    "Revenue growing",
+    true,
+    "revenue +2.8% y/y"
+   ],
+   [
+    "Cost-to-income under 55%",
+    true,
+    "cost-to-income 54%"
+   ],
+   [
+    "Net interest income growing",
+    true,
+    "net interest income +2.7% y/y"
+   ],
+   [
+    "Equity above 8% of assets",
+    true,
+    "equity/assets 12.2%"
+   ],
+   [
+    "Profit not reliant on FX or one-offs",
+    true,
+    "underlying profit before tax ₦480.4bn vs reported ₦503.0bn"
+   ]
+  ],
+  "score": 8.0,
+  "warnings": [],
+  "flags": [
+   "revenue: figure not found on its evidence line",
+   "profit after tax: figure not found on its evidence line",
+   "total equity: figure not found on its evidence line",
+   "total assets: figure not found on its evidence line",
+   "total liabilities: figure not found on its evidence line"
+  ],
+  "mcap": 1858449171575.25,
+  "results": {
+   "title": "Quarter 3 - financial statement for 2026",
+   "date": "2026-11-20",
+   "label": "9 months to 30 September 2026",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "age_days": 92,
+   "audited": false,
+   "basis": "group",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48424_UNITED_BANK_FOR_AFRICA_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_NOVEMBER_2026.pdf",
+   "rev": 2538858000000.0,
+   "rev0": 2468905000000.0,
+   "pat": 378682000000.0,
+   "pat0": 513416000000.0,
+   "pbt": 502975000000.0,
+   "fx": 22547000000.0,
+   "oneoff": null,
+   "eq": 4274966000000.0,
+   "assets": 34961794000000.0,
+   "debt": 852307000000.0,
+   "cash": 9676984000000.0,
+   "notes": "The group reported lower profit after tax of N401.6 billion for the nine months ended 30 September 2026 compared to N537.5 billion in the prior period.",
+   "evidence": {
+    "revenue": {
+     "page": 2,
+     "line": "Gross earnings"
+    },
+    "profit_after_tax": {
+     "page": 2,
+     "line": "Profit for the period"
+    },
+    "total_equity": {
+     "page": 3,
+     "line": "TOTAL EQUITY"
+    },
+    "total_assets": {
+     "page": 3,
+     "line": "TOTAL ASSETS"
+    },
+    "total_liabilities": {
+     "page": 3,
+     "line": "TOTAL LIABILITIES"
+    }
+   }
+  },
+  "filings": [
+   {
+    "title": "Notice of board meeting (bm)",
+    "date": "2026-12-30"
+   },
+   {
+    "title": "Quarter 3 - financial statement for 2026",
+    "date": "2026-11-20"
+   },
+   {
+    "title": "Quarter 2 - financial statement for 2026",
+    "date": "2026-11-20"
+   },
+   {
+    "title": "Board meeting resolution",
+    "date": "2026-10-30"
+   }
+  ],
+  "as_of": "2026-12-31"
+ },
+ "DANGREF": {
+  "bank": false,
+  "insurer": false,
+  "checks": [],
+  "warnings": [
+   "couldn't read the latest results (AI busy (last: gemini-flash-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently exp)"
+  ],
+  "flags": [],
+  "mcap": 70294630579330.3,
+  "filings": [
+   {
+    "title": "Dprp free float announcement",
+    "date": "2026-12-23"
+   },
+   {
+    "title": "Notification of closed period",
+    "date": "2026-12-22"
+   },
+   {
+    "title": "Board profile announcement",
+    "date": "2026-12-04"
+   },
+   {
+    "title": "Dividend announcement",
+    "date": "2026-12-01"
+   }
+  ],
+  "as_of": "2026-12-31"
+ },
+ "OANDO": {
+  "source": "results: Nine months ended 30 September 2026",
+  "period": "annualised from 9 months",
+  "status": "verified",
+  "pe": 5.296041390685178,
+  "eps": 11.612447007715588,
+  "cr": 0.24971485364397383,
+  "margin": 3.900009144671342,
+  "rev_g": 9.233811153882332,
+  "pat_g": -47.04872063900392,
+  "cash_q": 2.0115402662613464,
+  "eq_assets": -9.459369207743924,
+  "underlying_pbt": -182856982000.0,
+  "bank": false,
+  "insurer": false,
+  "check_text": "key figures found in the PDF text ✓",
+  "check_eps": false,
+  "checks": [
+   [
+    "Profitable",
+    true,
+    "positive earnings"
+   ],
+   [
+    "P/E under 10",
+    true,
+    "P/E 5.3x"
+   ],
+   [
+    "Profit growing faster than inflation (13.9%)",
+    false,
+    "profit -47.0% y/y"
+   ],
+   [
+    "Revenue growing",
+    true,
+    "revenue +9.2% y/y"
+   ],
+   [
+    "Current ratio above 1",
+    false,
+    "current ratio 0.25x"
+   ],
+   [
+    "Cash backs profit",
+    true,
+    "operating cash flow 2.0x profit"
+   ],
+   [
+    "Profit not reliant on FX or one-offs",
+    false,
+    "underlying profit before tax -₦182.9bn vs reported -₦74.6bn"
+   ]
+  ],
+  "score": 5.7,
+  "warnings": [],
+  "flags": [
+   "reported EPS ₦11.70 differs from profit ÷ shares (₦8.71): the share count may have changed (bonus/rights)",
+   "⚠️ negative equity: liabilities exceed assets, so P/B, ROE and debt/equity don't apply"
+  ],
+  "mcap": 764531867581.5,
+  "results": {
+   "title": "Quarter 3 - financial statement for 2026",
+   "date": "2026-10-30",
+   "label": "Nine months ended 30 September 2026",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "age_days": 92,
+   "audited": false,
+   "basis": "group",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48281_OANDO_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+   "rev": 2776130388000.0,
+   "rev0": 2541457044000.0,
+   "pat": 108269339000.0,
+   "pat0": 204469732000.0,
+   "pbt": -74646713000.0,
+   "fx": 45881023000.0,
+   "oneoff": 62329246000.0,
+   "eq": -477126414000.0,
+   "assets": 5043955929000.0,
+   "debt": 2162265748000.0,
+   "cash": 175940608000.0,
+   "notes": "The Group posted a loss before tax but achieved positive net profit due to a large income tax credit of N181.1 billion arising from reversals of tax provisions, while total equity remains negative at N512.6 billion.",
+   "evidence": {
+    "revenue": {
+     "page": 3,
+     "line": "Revenue from contract with customers 2,776,130,388"
+    },
+    "profit_after_tax": {
+     "page": 3,
+     "line": "Profit for the period 106,451,690"
+    },
+    "total_equity": {
+     "page": 7,
+     "line": "Total equity (512,588,011)"
+    },
+    "total_assets": {
+     "page": 7,
+     "line": "Total assets 5,043,955,929"
+    },
+    "total_liabilities": {
+     "page": 7,
+     "line": "Total liabilities 5,556,543,940"
+    }
+   }
+  },
+  "filings": [
+   {
+    "title": "Oando press release",
+    "date": "2026-12-02"
+   },
+   {
+    "title": "Oando plc - rights issue",
+    "date": "2026-11-27"
+   },
+   {
+    "title": "Oando plc",
+    "date": "2026-10-30"
+   },
+   {
+    "title": "Quarter 3 - financial statement for 2026",
+    "date": "2026-10-30"
+   }
+  ],
+  "as_of": "2026-12-31"
  }
 }

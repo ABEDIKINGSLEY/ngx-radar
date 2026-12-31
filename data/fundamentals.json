@@ -454,5 +454,595 @@
     "sign": true
    }
   }
+ },
+ "https://doclib.ngxgroup.com/Financial_NewsDocs/JOHN_HOLT_PLC_-_CONSOLIDATED_2026_UPDATED_AFS.pdf": {
+  "company": "JOHN HOLT PLC",
+  "period_label": "year ended 30 September 2026",
+  "period_end": "2026-09-30",
+  "months": 12,
+  "audited": true,
+  "basis": "group",
+  "unit": "millions",
+  "industry": "other",
+  "revenue": 2966,
+  "revenue_prior": 1449,
+  "profit_before_tax": 4834,
+  "profit_before_tax_prior": 364,
+  "income_tax": -1111,
+  "profit_after_tax": 3723,
+  "profit_after_tax_prior": 469,
+  "profit_owners": 3723,
+  "profit_owners_prior": 469,
+  "fx_gain_loss": 95,
+  "one_off_items": 5340,
+  "eps": 957,
+  "eps_unit": "kobo",
+  "total_assets": 16224,
+  "total_equity": 8989,
+  "total_liabilities": 7235,
+  "equity_owners": 8989,
+  "borrowings": 971,
+  "cash": 697,
+  "current_assets": 2755,
+  "current_liabilities": 5012,
+  "operating_cash_flow": 36,
+  "interest_income": null,
+  "interest_expense": 250,
+  "net_interest_income": null,
+  "net_interest_income_prior": null,
+  "operating_income": null,
+  "operating_expenses": null,
+  "loans_to_customers": null,
+  "customer_deposits": null,
+  "capital_adequacy_pct": null,
+  "npl_pct": null,
+  "dividend_per_share": null,
+  "dividend_unit": null,
+  "evidence": {
+   "revenue": {
+    "page": 22,
+    "line": "Revenue 11 2,966 1,449 2,966 1,449"
+   },
+   "profit_after_tax": {
+    "page": 22,
+    "line": "Profit after tax 3,723 469 1,425 153"
+   },
+   "total_equity": {
+    "page": 25,
+    "line": "Total equity 8,989 5,266 4,089 2,664"
+   },
+   "total_assets": {
+    "page": 24,
+    "line": "Total Asset 16,224 9,740 10,672 6,712"
+   },
+   "total_liabilities": {
+    "page": 25,
+    "line": "Total liabilities 7,235 4,474 6,583 4,048"
+   }
+  },
+  "notes": "Significant fair value gain on investment properties of N5,340 million substantially boosted profit for the year.",
+  "_model": "gemini-flash-lite-latest",
+  "_title": "Audited financial statements for the year ended 30 september 2026",
+  "_date": "2026-12-30",
+  "_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/JOHN_HOLT_PLC_-_CONSOLIDATED_2026_UPDATED_AFS.pdf",
+  "_sym": "JOHNHOLT",
+  "_sha": "656571a598bc99de",
+  "_has_text": true,
+  "_textcheck": {
+   "revenue": true,
+   "profit_after_tax": true,
+   "total_equity": true,
+   "total_assets": true,
+   "total_liabilities": true
+  },
+  "_evidence": {
+   "revenue": {
+    "page": 22,
+    "line": "Revenue 11 2,966 1,449 2,966 1,449",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "profit_after_tax": {
+    "page": 22,
+    "line": "Profit after tax 3,723 469 1,425 153",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_equity": {
+    "page": 25,
+    "line": "Total equity 8,989 5,266 4,089 2,664",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_assets": {
+    "page": 24,
+    "line": "Total Asset 16,224 9,740 10,672 6,712",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_liabilities": {
+    "page": 25,
+    "line": "Total liabilities 7,235 4,474 6,583 4,048",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   }
+  }
+ },
+ "https://doclib.ngxgroup.com/Financial_NewsDocs/48586_MULTI-TREX_INTEGRATED_FOODS_PLC-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2027_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf": {
+  "company": "Multi-Trex Integrated Foods Plc",
+  "period_label": "Quarter 2 (6 Months) Ended 31st October, 2026",
+  "period_end": "2026-10-31",
+  "months": 6,
+  "audited": false,
+  "basis": "company",
+  "unit": "thousands",
+  "industry": "other",
+  "revenue": 22979,
+  "revenue_prior": null,
+  "profit_before_tax": -397740,
+  "profit_before_tax_prior": null,
+  "income_tax": 18483,
+  "profit_after_tax": -416223,
+  "profit_after_tax_prior": null,
+  "profit_owners": -416223,
+  "profit_owners_prior": null,
+  "fx_gain_loss": 488274,
+  "one_off_items": 595898,
+  "eps": -0.03,
+  "eps_unit": "naira",
+  "total_assets": 31413186,
+  "total_equity": 11410535,
+  "total_liabilities": 20002651,
+  "equity_owners": 11410535,
+  "borrowings": 19890900,
+  "cash": 2429642,
+  "current_assets": 17547796,
+  "current_liabilities": 20002651,
+  "operating_cash_flow": -16615906,
+  "interest_income": null,
+  "interest_expense": 615316,
+  "net_interest_income": null,
+  "net_interest_income_prior": null,
+  "operating_income": null,
+  "operating_expenses": 893058,
+  "loans_to_customers": null,
+  "customer_deposits": null,
+  "capital_adequacy_pct": null,
+  "npl_pct": null,
+  "dividend_per_share": null,
+  "dividend_unit": null,
+  "evidence": {
+   "revenue": {
+    "page": 8,
+    "line": "TURNOVER 17 22,979 3,109,441"
+   },
+   "profit_after_tax": {
+    "page": 8,
+    "line": "PROFIT / (LOSS) AFTER TAXATION (416,223) (897,058)"
+   },
+   "total_equity": {
+    "page": 9,
+    "line": "EQUITY 11,410,535 7,580,353"
+   },
+   "total_assets": {
+    "page": 9,
+    "line": "TOTAL ASSETS 31,413,186 13,746,524"
+   },
+   "total_liabilities": {
+    "page": 9,
+    "line": "TOTAL LIABILITIES 20,002,651 2,816,171"
+   }
+  },
+  "notes": "Company reported a net loss for the period, secured a US$15 million trade finance facility, and settled its NEXIM Bank loan.",
+  "_model": "gemini-flash-lite-latest",
+  "_title": "Quarter 2 - financial statement for 2027",
+  "_date": "2026-12-30",
+  "_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48586_MULTI-TREX_INTEGRATED_FOODS_PLC-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2027_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf",
+  "_sym": "MULTITREX",
+  "_sha": "527f75e593f20ff7",
+  "_has_text": true,
+  "_textcheck": {
+   "revenue": true,
+   "profit_after_tax": true,
+   "total_equity": true,
+   "total_assets": true,
+   "total_liabilities": true
+  },
+  "_evidence": {
+   "revenue": {
+    "page": 8,
+    "line": "TURNOVER 17 22,979 3,109,441",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "profit_after_tax": {
+    "page": 8,
+    "line": "PROFIT / (LOSS) AFTER TAXATION (416,223) (897,058)",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_equity": {
+    "page": 9,
+    "line": "EQUITY 11,410,535 7,580,353",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_assets": {
+    "page": 9,
+    "line": "TOTAL ASSETS 31,413,186 13,746,524",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_liabilities": {
+    "page": 9,
+    "line": "TOTAL LIABILITIES 20,002,651 2,816,171",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   }
+  }
+ },
+ "https://doclib.ngxgroup.com/Financial_NewsDocs/48134_FIRST_HOLDCO_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf": {
+  "company": "First HoldCo Plc",
+  "period_label": "Period ended 30 September 2026",
+  "period_end": "2026-09-30",
+  "months": 9,
+  "audited": false,
+  "basis": "group",
+  "unit": "millions",
+  "industry": "bank",
+  "revenue": 2093131,
+  "revenue_prior": 2292378,
+  "profit_before_tax": 911241,
+  "profit_before_tax_prior": 566537,
+  "income_tax": 166629,
+  "profit_after_tax": 744450,
+  "profit_after_tax_prior": 450868,
+  "profit_owners": 737925,
+  "profit_owners_prior": 445879,
+  "fx_gain_loss": 86242,
+  "one_off_items": null,
+  "eps": 16.45,
+  "eps_unit": "naira",
+  "total_assets": 32195884,
+  "total_equity": 3861523,
+  "total_liabilities": 28334361,
+  "equity_owners": 3794497,
+  "borrowings": 1191144,
+  "cash": 3491086,
+  "current_assets": null,
+  "current_liabilities": null,
+  "operating_cash_flow": -311924,
+  "interest_income": 2093131,
+  "interest_expense": 833002,
+  "net_interest_income": 1260129,
+  "net_interest_income_prior": 1500578,
+  "operating_income": null,
+  "operating_expenses": 519691,
+  "loans_to_customers": 9393696,
+  "customer_deposits": 22909795,
+  "capital_adequacy_pct": null,
+  "npl_pct": null,
+  "dividend_per_share": null,
+  "dividend_unit": null,
+  "evidence": {
+   "revenue": {
+    "page": 5,
+    "line": "Interest income 4 695,081 2,093,131 854,969 2,292,378"
+   },
+   "profit_after_tax": {
+    "page": 5,
+    "line": "PROFIT FOR THE PERIOD 218,320 744,450 161,096 450,868"
+   },
+   "total_equity": {
+    "page": 9,
+    "line": "Total equity 3,861,523 3,301,365 625,032 545,861"
+   },
+   "total_assets": {
+    "page": 9,
+    "line": "Total assets 32,195,884 27,250,935 815,254 560,019"
+   },
+   "total_liabilities": {
+    "page": 9,
+    "line": "Total liabilities 28,334,361 23,949,570 190,222 14,158"
+   }
+  },
+  "notes": "Consolidated financial statements for the period ended 30 September 2026.",
+  "_model": "gemini-flash-lite-latest",
+  "_title": "Quarter 3 - financial statement for 2026",
+  "_date": "2026-10-23",
+  "_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48134_FIRST_HOLDCO_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+  "_sym": "FIRSTHOLDCO",
+  "_sha": "88b973d30a37ec99",
+  "_has_text": true,
+  "_textcheck": {
+   "revenue": true,
+   "profit_after_tax": true,
+   "total_equity": true,
+   "total_assets": true,
+   "total_liabilities": true
+  },
+  "_evidence": {
+   "revenue": {
+    "page": 5,
+    "line": "Interest income 4 695,081 2,093,131 854,969 2,292,378",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "profit_after_tax": {
+    "page": 5,
+    "line": "PROFIT FOR THE PERIOD 218,320 744,450 161,096 450,868",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_equity": {
+    "page": 9,
+    "line": "Total equity 3,861,523 3,301,365 625,032 545,861",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_assets": {
+    "page": 9,
+    "line": "Total assets 32,195,884 27,250,935 815,254 560,019",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_liabilities": {
+    "page": 9,
+    "line": "Total liabilities 28,334,361 23,949,570 190,222 14,158",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   }
+  }
+ },
+ "https://doclib.ngxgroup.com/Financial_NewsDocs/48424_UNITED_BANK_FOR_AFRICA_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_NOVEMBER_2026.pdf": {
+  "company": "United Bank for Africa Plc",
+  "period_label": "9 months to 30 September 2026",
+  "period_end": "2026-09-30",
+  "months": 9,
+  "audited": false,
+  "basis": "group",
+  "unit": "millions",
+  "industry": "bank",
+  "revenue": 2538858,
+  "revenue_prior": 2468905,
+  "profit_before_tax": 502975,
+  "profit_before_tax_prior": 578597,
+  "income_tax": 101371,
+  "profit_after_tax": 401604,
+  "profit_after_tax_prior": 537527,
+  "profit_owners": 378682,
+  "profit_owners_prior": 513416,
+  "fx_gain_loss": 22547,
+  "one_off_items": null,
+  "eps": 8.57,
+  "eps_unit": "naira",
+  "total_assets": 34961794,
+  "total_equity": 4393789,
+  "total_liabilities": 30568005,
+  "equity_owners": 4274966,
+  "borrowings": 852307,
+  "cash": 9676984,
+  "current_assets": null,
+  "current_liabilities": null,
+  "operating_cash_flow": 1925316,
+  "interest_income": 1931147,
+  "interest_expense": 738978,
+  "net_interest_income": 1192169,
+  "net_interest_income_prior": 1160810,
+  "operating_income": 1669422,
+  "operating_expenses": 894331,
+  "loans_to_customers": 7444292,
+  "customer_deposits": 24598012,
+  "capital_adequacy_pct": null,
+  "npl_pct": null,
+  "dividend_per_share": null,
+  "dividend_unit": null,
+  "evidence": {
+   "revenue": {
+    "page": 2,
+    "line": "Gross earnings"
+   },
+   "profit_after_tax": {
+    "page": 2,
+    "line": "Profit for the period"
+   },
+   "total_equity": {
+    "page": 3,
+    "line": "TOTAL EQUITY"
+   },
+   "total_assets": {
+    "page": 3,
+    "line": "TOTAL ASSETS"
+   },
+   "total_liabilities": {
+    "page": 3,
+    "line": "TOTAL LIABILITIES"
+   }
+  },
+  "notes": "The group reported lower profit after tax of N401.6 billion for the nine months ended 30 September 2026 compared to N537.5 billion in the prior period.",
+  "_model": "gemini-flash-lite-latest",
+  "_title": "Quarter 3 - financial statement for 2026",
+  "_date": "2026-11-20",
+  "_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48424_UNITED_BANK_FOR_AFRICA_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_NOVEMBER_2026.pdf",
+  "_sym": "UBA",
+  "_sha": "b522c6b51d34f40a",
+  "_has_text": true,
+  "_textcheck": {
+   "revenue": true,
+   "profit_after_tax": true,
+   "total_equity": true,
+   "total_assets": true,
+   "total_liabilities": true
+  },
+  "_evidence": {
+   "revenue": {
+    "page": 2,
+    "line": "Gross earnings",
+    "in_line": false,
+    "on_page": true,
+    "sign": null
+   },
+   "profit_after_tax": {
+    "page": 2,
+    "line": "Profit for the period",
+    "in_line": false,
+    "on_page": true,
+    "sign": null
+   },
+   "total_equity": {
+    "page": 3,
+    "line": "TOTAL EQUITY",
+    "in_line": false,
+    "on_page": true,
+    "sign": null
+   },
+   "total_assets": {
+    "page": 3,
+    "line": "TOTAL ASSETS",
+    "in_line": false,
+    "on_page": true,
+    "sign": null
+   },
+   "total_liabilities": {
+    "page": 3,
+    "line": "TOTAL LIABILITIES",
+    "in_line": false,
+    "on_page": true,
+    "sign": null
+   }
+  }
+ },
+ "https://doclib.ngxgroup.com/Financial_NewsDocs/48281_OANDO_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf": {
+  "company": "Oando PLC",
+  "period_label": "Nine months ended 30 September 2026",
+  "period_end": "2026-09-30",
+  "months": 9,
+  "audited": false,
+  "basis": "group",
+  "unit": "thousands",
+  "industry": "other",
+  "revenue": 2776130388,
+  "revenue_prior": 2541457044,
+  "profit_before_tax": -74646713,
+  "profit_before_tax_prior": 19458357,
+  "income_tax": -181098403,
+  "profit_after_tax": 106451690,
+  "profit_after_tax_prior": 201306913,
+  "profit_owners": 108269339,
+  "profit_owners_prior": 204469732,
+  "fx_gain_loss": 45881023,
+  "one_off_items": 62329246,
+  "eps": 11.7,
+  "eps_unit": "naira",
+  "total_assets": 5043955929,
+  "total_equity": -512588011,
+  "total_liabilities": 5556543940,
+  "equity_owners": -477126414,
+  "borrowings": 2162265748,
+  "cash": 175940608,
+  "current_assets": 1067795323,
+  "current_liabilities": 4276058502,
+  "operating_cash_flow": 217788135,
+  "interest_income": 8975092,
+  "interest_expense": 244202168,
+  "net_interest_income": -235227076,
+  "net_interest_income_prior": 128006221,
+  "operating_income": null,
+  "operating_expenses": 157907626,
+  "loans_to_customers": null,
+  "customer_deposits": null,
+  "capital_adequacy_pct": null,
+  "npl_pct": null,
+  "dividend_per_share": null,
+  "dividend_unit": null,
+  "evidence": {
+   "revenue": {
+    "page": 3,
+    "line": "Revenue from contract with customers 2,776,130,388"
+   },
+   "profit_after_tax": {
+    "page": 3,
+    "line": "Profit for the period 106,451,690"
+   },
+   "total_equity": {
+    "page": 7,
+    "line": "Total equity (512,588,011)"
+   },
+   "total_assets": {
+    "page": 7,
+    "line": "Total assets 5,043,955,929"
+   },
+   "total_liabilities": {
+    "page": 7,
+    "line": "Total liabilities 5,556,543,940"
+   }
+  },
+  "notes": "The Group posted a loss before tax but achieved positive net profit due to a large income tax credit of N181.1 billion arising from reversals of tax provisions, while total equity remains negative at N512.6 billion.",
+  "_model": "gemini-flash-latest",
+  "_title": "Quarter 3 - financial statement for 2026",
+  "_date": "2026-10-30",
+  "_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48281_OANDO_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+  "_sym": "OANDO",
+  "_sha": "adfb5555547b821d",
+  "_has_text": true,
+  "_textcheck": {
+   "revenue": true,
+   "profit_after_tax": true,
+   "total_equity": true,
+   "total_assets": true,
+   "total_liabilities": true
+  },
+  "_evidence": {
+   "revenue": {
+    "page": 3,
+    "line": "Revenue from contract with customers 2,776,130,388",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "profit_after_tax": {
+    "page": 3,
+    "line": "Profit for the period 106,451,690",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_equity": {
+    "page": 7,
+    "line": "Total equity (512,588,011)",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_assets": {
+    "page": 7,
+    "line": "Total assets 5,043,955,929",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_liabilities": {
+    "page": 7,
+    "line": "Total liabilities 5,556,543,940",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   }
+  }
  }
 }
