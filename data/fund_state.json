@@ -3,7 +3,7 @@
   "checked": "2026-12-30"
  },
  "PZ": {
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "JOHNHOLT": {
   "checked": "2026-12-31"
@@ -11,7 +11,7 @@
  "ABBEYBANK": {
   "checked": "2026-12-30"
  },
- "_batch": "2026-12-31",
+ "_batch": "2027-01-01",
  "MULTITREX": {
   "checked": "2026-12-31"
  },
@@ -23,5 +23,20 @@
  },
  "OANDO": {
   "checked": "2026-12-31"
+ },
+ "DANGREF": {
+  "checked": "2027-01-01"
+ },
+ "MTNN": {
+  "checked": "2027-01-01"
+ },
+ "ZENITHBANK": {
+  "checked": "2027-01-01"
+ },
+ "ACCESSCORP": {
+  "checked": "2027-01-01"
+ },
+ "GTCO": {
+  "checked": "2027-01-01"
  }
 }

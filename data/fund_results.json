@@ -133,7 +133,7 @@
    "label": "six months ended 30 November 2026",
    "months": 6,
    "period_end": "2026-11-30",
-   "age_days": 31,
+   "age_days": 32,
    "audited": false,
    "basis": "group",
    "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48541_PZ_CUSSONS_NIGERIA_PLC-PZCN-_Q2_FY27_MARKET_ANNOUNCEMENT_CORPORATE_ACTIONS_DECEMBER_2026.pdf",
@@ -182,7 +182,7 @@
     "date": "2026-12-08"
    }
   ],
-  "as_of": "2026-12-31"
+  "as_of": "2027-01-01"
  },
  "JOHNHOLT": {
   "source": "results: year ended 30 September 2026",
@@ -835,14 +835,115 @@
   "as_of": "2026-12-31"
  },
  "DANGREF": {
+  "source": "results: 9 Month ended 30 September 2026",
+  "period": "annualised from 9 months",
+  "status": "verified",
+  "pe": 8.159924753400867,
+  "pb": 3.8329321826515406,
+  "roe": 46.97264127410076,
+  "eps": 68.66484887210264,
+  "de": 0.43593090539141444,
+  "cr": 2.4959911016113403,
+  "margin": 21.01903424927672,
+  "rev_g": 116.8034592726543,
+  "cash_q": 0.6623058744047545,
+  "eq_assets": 58.545108835744074,
+  "underlying_pbt": 6489747467000.0,
   "bank": false,
   "insurer": false,
-  "checks": [],
-  "warnings": [
-   "couldn't read the latest results (AI busy (last: gemini-flash-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently exp)"
+  "check_text": "key figures found in the PDF text ✓",
+  "check_eps": true,
+  "checks": [
+   [
+    "Profitable",
+    true,
+    "positive earnings"
+   ],
+   [
+    "P/E under 10",
+    true,
+    "P/E 8.2x"
+   ],
+   [
+    "P/B under 1.5",
+    false,
+    "P/B 3.8x"
+   ],
+   [
+    "ROE above 15%",
+    true,
+    "ROE 47.0%"
+   ],
+   [
+    "Revenue growing",
+    true,
+    "revenue +116.8% y/y"
+   ],
+   [
+    "Debt under 1x equity",
+    true,
+    "debt/equity 0.44x"
+   ],
+   [
+    "Current ratio above 1",
+    true,
+    "current ratio 2.50x"
+   ],
+   [
+    "Cash backs profit",
+    false,
+    "operating cash flow 0.7x profit"
+   ]
   ],
+  "score": 7.5,
+  "warnings": [],
   "flags": [],
   "mcap": 70294630579330.3,
+  "results": {
+   "title": "Unaudited financial statements for the period ended 30 september 2026",
+   "date": "2026-12-01",
+   "label": "9 Month ended 30 September 2026",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "age_days": 93,
+   "audited": false,
+   "basis": "company",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/DPRP_-_3RD_QUARTER_2026_UNAUDITED_FINANCIAL_STATEMENTS.pdf",
+   "rev": 30738629798000.0,
+   "rev0": 14178108551000.0,
+   "pat": 6460963125000.0,
+   "pat0": -180804731000.0,
+   "pbt": 6489747467000.0,
+   "fx": null,
+   "oneoff": null,
+   "eq": 18339648924000.0,
+   "assets": 31325672270000.0,
+   "debt": 7994819760000.0,
+   "cash": 8784946731000.0,
+   "notes": "Turned profitable from prior period loss; issued new shares and completed a share split with restated prior-period EPS.",
+   "evidence": {
+    "revenue": {
+     "page": 5,
+     "line": "Revenue 6 22,476,859 9,193,988 8,567,328 3,629,227 30,738,629,798 14,178,108,551 11,603,687,519 5,539,200,453"
+    },
+    "profit_after_tax": {
+     "page": 5,
+     "line": "Profit/(loss) for the period 4,724,416 (117,247) 2,903,903 164,881 6,460,963,125 (180,804,731) 3,956,531,151 257,182,088"
+    },
+    "total_equity": {
+     "page": 6,
+     "line": "13,794,389 6,099,369 18,339,648,924 8,828,355,151"
+    },
+    "total_assets": {
+     "page": 6,
+     "line": "Total Assets 23,561,992 15,472,910 31,325,672,270 22,395,799,983"
+    },
+    "total_liabilities": {
+     "page": 6,
+     "line": "Total Liabilities 9,767,603 9,373,541 12,986,023,346 13,567,444,832"
+    }
+   }
+  },
   "filings": [
    {
     "title": "Dprp free float announcement",
@@ -861,7 +962,7 @@
     "date": "2026-12-01"
    }
   ],
-  "as_of": "2026-12-31"
+  "as_of": "2027-01-01"
  },
  "OANDO": {
   "source": "results: Nine months ended 30 September 2026",
@@ -988,5 +1089,560 @@
    }
   ],
   "as_of": "2026-12-31"
+ },
+ "MTNN": {
+  "source": "results: 9 months ended 30 September 2026",
+  "period": "annualised from 9 months",
+  "status": "partly verified",
+  "pe": 10.527746062114113,
+  "pb": 19.380739015361883,
+  "roe": 184.09200697865208,
+  "eps": 73.99494587007223,
+  "de": 0.39497598669047657,
+  "cr": 0.4487162694702222,
+  "margin": 25.256718421840397,
+  "rev_g": 23.64833263334283,
+  "pat_g": 55.31822150536201,
+  "cash_q": 1.982247286671347,
+  "eq_assets": 14.126070661571347,
+  "underlying_pbt": 1715507000000.0,
+  "bank": false,
+  "insurer": false,
+  "check_text": "key figures found in the PDF text ✓",
+  "check_eps": true,
+  "checks": [
+   [
+    "Profitable",
+    true,
+    "positive earnings"
+   ],
+   [
+    "P/E under 10",
+    false,
+    "P/E 10.5x"
+   ],
+   [
+    "P/B under 1.5",
+    false,
+    "P/B 19.4x"
+   ],
+   [
+    "ROE above 15%",
+    true,
+    "ROE 184.1%"
+   ],
+   [
+    "Profit growing faster than inflation (13.9%)",
+    true,
+    "profit +55.3% y/y"
+   ],
+   [
+    "Revenue growing",
+    true,
+    "revenue +23.6% y/y"
+   ],
+   [
+    "Debt under 1x equity",
+    true,
+    "debt/equity 0.39x"
+   ],
+   [
+    "Current ratio above 1",
+    false,
+    "current ratio 0.45x"
+   ],
+   [
+    "Cash backs profit",
+    true,
+    "operating cash flow 2.0x profit"
+   ],
+   [
+    "Profit not reliant on FX or one-offs",
+    true,
+    "underlying profit before tax ₦1.7tn vs reported ₦1.8tn"
+   ]
+  ],
+  "score": 7.0,
+  "warnings": [],
+  "flags": [
+   "total equity: figure not found on its evidence line"
+  ],
+  "mcap": 16355541320237.0,
+  "results": {
+   "title": "Mtn nigeria q3 2026 earnings release",
+   "date": "2026-10-30",
+   "label": "9 months ended 30 September 2026",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "age_days": 93,
+   "audited": false,
+   "basis": "group",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48326_MTN_NIGERIA_COMMUNICATIONS_PLC-MTN_NIGERIA_Q3_2026_EARNINGS_RELEASE_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
+   "rev": 4613323000000.0,
+   "rev0": 3731003000000.0,
+   "pat": 1165174000000.0,
+   "pat0": 750185000000.0,
+   "pbt": 1795645000000.0,
+   "fx": 80138000000.0,
+   "oneoff": null,
+   "eq": 843907000000.0,
+   "assets": 5974110000000.0,
+   "debt": 333323000000.0,
+   "cash": 380992000000.0,
+   "notes": "Strong top-line growth and disciplined cost management supported by a stronger naira resulted in significantly higher profitability and cash generation.",
+   "evidence": {
+    "revenue": {
+     "page": 7,
+     "line": "Revenue 4,613,323 3,731,003 4,600,183 3,726,967"
+    },
+    "profit_after_tax": {
+     "page": 7,
+     "line": "Profit for the period 1,165,174 750,185 1,137,337 687,334"
+    },
+    "total_equity": {
+     "page": 8,
+     "line": "Total equity and liabilities 5,974,110 5,403,489 5,932,967 5,421,779"
+    },
+    "total_assets": {
+     "page": 8,
+     "line": "Total assets 5,974,110 5,403,489 5,932,967 5,421,779"
+    },
+    "total_liabilities": {
+     "page": 8,
+     "line": "Total liabilities 5,130,203 4,854,777 5,076,917 4,833,344"
+    }
+   }
+  },
+  "filings": [
+   {
+    "title": "Mtn nigeria receives ncc approval for 2100 and 3500mhz spectrum transfer",
+    "date": "2026-12-28"
+   },
+   {
+    "title": "Notices of board meeting (bm) - notice",
+    "date": "2026-12-21"
+   },
+   {
+    "title": "Directorsdealings",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Directorsdealings",
+    "date": "2026-12-10"
+   }
+  ],
+  "as_of": "2027-01-01"
+ },
+ "ZENITHBANK": {
+  "source": "results: 9 months to 30 September 2026",
+  "period": "annualised from 9 months",
+  "status": "verified",
+  "pe": 5.071740806929199,
+  "pb": 0.8995173300439996,
+  "roe": 17.73586948321661,
+  "eps": 21.88597647741535,
+  "de": 0.027323417910468377,
+  "margin": 23.52782687115571,
+  "rev_g": -15.022736918153324,
+  "pat_g": -11.745261220359303,
+  "cash_q": 1.2721526685851603,
+  "eq_assets": 14.737981478696755,
+  "underlying_pbt": 888946000000.0,
+  "ldr": 42.91649166970191,
+  "nii_g": 0.08786958554931612,
+  "bank": true,
+  "insurer": false,
+  "check_text": "key figures found in the PDF text ✓",
+  "check_eps": true,
+  "checks": [
+   [
+    "Profitable",
+    true,
+    "positive earnings"
+   ],
+   [
+    "P/E under 10",
+    true,
+    "P/E 5.1x"
+   ],
+   [
+    "P/B under 1.5",
+    true,
+    "P/B 0.9x"
+   ],
+   [
+    "ROE above 15%",
+    true,
+    "ROE 17.7%"
+   ],
+   [
+    "Profit growing faster than inflation (13.9%)",
+    false,
+    "profit -11.7% y/y"
+   ],
+   [
+    "Revenue growing",
+    false,
+    "revenue -15.0% y/y"
+   ],
+   [
+    "Net interest income growing",
+    true,
+    "net interest income +0.1% y/y"
+   ],
+   [
+    "Equity above 8% of assets",
+    true,
+    "equity/assets 14.7%"
+   ],
+   [
+    "Profit not reliant on FX or one-offs",
+    true,
+    "underlying profit before tax ₦888.9bn vs reported ₦928.8bn"
+   ]
+  ],
+  "score": 7.8,
+  "warnings": [],
+  "flags": [],
+  "mcap": 4558751130111.0,
+  "results": {
+   "title": "Quarter 3 - financial statement for 2026",
+   "date": "2026-10-30",
+   "label": "9 months to 30 September 2026",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "age_days": 93,
+   "audited": false,
+   "basis": "group",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48295_ZENITH_BANK_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+   "rev": 2865288000000.0,
+   "rev0": 3371829000000.0,
+   "pat": 674140000000.0,
+   "pat0": 763857000000.0,
+   "pbt": 928797000000.0,
+   "fx": 37217000000.0,
+   "oneoff": 2634000000.0,
+   "eq": 5067997000000.0,
+   "assets": 34387321000000.0,
+   "debt": 138475000000.0,
+   "cash": 4379726000000.0,
+   "notes": "During the period, the Group incorporated Zenith Bank Cote d'Ivoire and acquired 100% of Paramount Bank Kenya Limited, recognizing a bargain purchase gain of N2.634 billion.",
+   "evidence": {
+    "revenue": {
+     "page": 4,
+     "line": "Gross earnings 965,001 2,865,288 3,371,829 4,192,003 773,674 2,310,005 2,813,143 3,408,890"
+    },
+    "profit_after_tax": {
+     "page": 4,
+     "line": "Profit after tax 244,719 675,826 764,204 1,040,546 159,923 467,350 579,071 813,083"
+    },
+    "total_equity": {
+     "page": 7,
+     "line": "Total shareholders' equity 5,073,128 4,730,086 4,924,206 3,781,304 3,540,315 3,700,883"
+    },
+    "total_assets": {
+     "page": 6,
+     "line": "Total assets 34,387,321 31,176,359 31,458,051 25,898,710 24,217,644 23,602,421"
+    },
+    "total_liabilities": {
+     "page": 6,
+     "line": "Total liabilities 29,314,193 26,446,273 26,533,845 22,117,406 20,677,329 19,901,538"
+    }
+   }
+  },
+  "filings": [
+   {
+    "title": "Directorsdealings",
+    "date": "2026-12-29"
+   },
+   {
+    "title": "Zenith bank plc announcement",
+    "date": "2026-12-14"
+   },
+   {
+    "title": "Directorsdealings",
+    "date": "2026-12-04"
+   },
+   {
+    "title": "Directorsdealings",
+    "date": "2026-11-23"
+   }
+  ],
+  "as_of": "2027-01-01"
+ },
+ "ACCESSCORP": {
+  "source": "results: Six Months Ended 30 June 2026",
+  "period": "annualised from 6 months",
+  "status": "verified",
+  "pe": 2.522900606889512,
+  "pb": 0.2946170500652697,
+  "roe": 11.677711331977662,
+  "eps": 9.81013676575801,
+  "margin": 10.203865361940592,
+  "rev_g": 4.597704829078664,
+  "pat_g": 23.528131310324383,
+  "eq_assets": 8.26890192678392,
+  "underlying_pbt": 424413000000.0,
+  "cti": 65.23791604639099,
+  "ldr": 37.88533173133832,
+  "nii_g": 1.5187399962625525,
+  "bank": true,
+  "insurer": false,
+  "check_text": "key figures found in the PDF text ✓",
+  "checks": [
+   [
+    "Profitable",
+    true,
+    "positive earnings"
+   ],
+   [
+    "P/E under 10",
+    true,
+    "P/E 2.5x"
+   ],
+   [
+    "P/B under 1.5",
+    true,
+    "P/B 0.3x"
+   ],
+   [
+    "ROE above 15%",
+    false,
+    "ROE 11.7%"
+   ],
+   [
+    "Profit growing faster than inflation (13.9%)",
+    true,
+    "profit +23.5% y/y"
+   ],
+   [
+    "Revenue growing",
+    true,
+    "revenue +4.6% y/y"
+   ],
+   [
+    "Cost-to-income under 55%",
+    false,
+    "cost-to-income 65%"
+   ],
+   [
+    "Net interest income growing",
+    true,
+    "net interest income +1.5% y/y"
+   ],
+   [
+    "Equity above 8% of assets",
+    true,
+    "equity/assets 8.3%"
+   ],
+   [
+    "Profit not reliant on FX or one-offs",
+    true,
+    "underlying profit before tax ₦424.4bn vs reported ₦414.1bn"
+   ]
+  ],
+  "score": 8.0,
+  "warnings": [],
+  "flags": [
+   "these results are 6 months old: newer ones may not be filed yet"
+  ],
+  "mcap": 1345800962335.5,
+  "results": {
+   "title": "Press release on six months 2026 group unaudited results",
+   "date": "2026-11-02",
+   "label": "Six Months Ended 30 June 2026",
+   "months": 6,
+   "period_end": "2026-06-30",
+   "age_days": 185,
+   "audited": false,
+   "basis": "group",
+   "url": "https://doclib.ngxgroup.com/Listings-site/corporate-disclosure-site/Documents/Access_Holdings_Plc_Six_Months_2026_Group_Unaudited_Results_Press_Release_.pdf",
+   "rev": 2613882000000.0,
+   "rev0": 2498986000000.0,
+   "pat": 266717000000.0,
+   "pat0": 215916000000.0,
+   "pbt": 414132000000.0,
+   "fx": -37556000000.0,
+   "oneoff": 27275000000.0,
+   "eq": 4567967000000.0,
+   "assets": 55242728000000.0,
+   "debt": null,
+   "cash": null,
+   "notes": "Report includes a significant net loss on fair value hedge of ₦148,360 million.",
+   "evidence": {
+    "revenue": {
+     "page": 5,
+     "line": "Gross Earnings 2,613,882 2,498,986 4.6%"
+    },
+    "profit_after_tax": {
+     "page": 5,
+     "line": "Profit for the period (PAT) 266,717 215,916 23.5%"
+    },
+    "total_equity": {
+     "page": 5,
+     "line": "Shareholders’ Funds 4,567,967 4,478,672 2.0%"
+    },
+    "total_assets": {
+     "page": 5,
+     "line": "Total Assets 55,242,728 51,708,953 6.8%"
+    }
+   }
+  },
+  "filings": [
+   {
+    "title": "Announcement of board meeting date and closed period",
+    "date": "2026-12-30"
+   },
+   {
+    "title": "Appointment of ed by access bank",
+    "date": "2026-12-21"
+   },
+   {
+    "title": "Directorsdealings",
+    "date": "2026-12-11"
+   },
+   {
+    "title": "Directorsdealings",
+    "date": "2026-11-27"
+   }
+  ],
+  "as_of": "2027-01-01"
+ },
+ "GTCO": {
+  "source": "results: Period ended 30 September 2026",
+  "period": "annualised from 9 months",
+  "status": "verified",
+  "pe": 5.202105365498909,
+  "pb": 1.2176034443362693,
+  "roe": 23.405974289017404,
+  "eps": 22.10643420694554,
+  "de": 0.004299334602761503,
+  "margin": 46.908028170424515,
+  "rev_g": 4.956961128010318,
+  "pat_g": -11.928326472337602,
+  "cash_q": 1.5917759816252912,
+  "eq_assets": 18.787761224107324,
+  "underlying_pbt": 729595896000.0,
+  "ldr": 21.887253718262002,
+  "nii_g": -1.7074395366532436,
+  "bank": true,
+  "insurer": false,
+  "check_text": "key figures found in the PDF text ✓",
+  "check_eps": true,
+  "checks": [
+   [
+    "Profitable",
+    true,
+    "positive earnings"
+   ],
+   [
+    "P/E under 10",
+    true,
+    "P/E 5.2x"
+   ],
+   [
+    "P/B under 1.5",
+    true,
+    "P/B 1.2x"
+   ],
+   [
+    "ROE above 15%",
+    true,
+    "ROE 23.4%"
+   ],
+   [
+    "Profit growing faster than inflation (13.9%)",
+    false,
+    "profit -11.9% y/y"
+   ],
+   [
+    "Revenue growing",
+    true,
+    "revenue +5.0% y/y"
+   ],
+   [
+    "Net interest income growing",
+    false,
+    "net interest income -1.7% y/y"
+   ],
+   [
+    "Equity above 8% of assets",
+    true,
+    "equity/assets 18.8%"
+   ],
+   [
+    "Profit not reliant on FX or one-offs",
+    true,
+    "underlying profit before tax ₦729.6bn vs reported ₦879.9bn"
+   ]
+  ],
+  "score": 7.8,
+  "warnings": [],
+  "flags": [],
+  "mcap": 4203276394110.0,
+  "results": {
+   "title": "Quarter 3 - financial statement for 2026",
+   "date": "2026-10-27",
+   "label": "Period ended 30 September 2026",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "age_days": 93,
+   "audited": false,
+   "basis": "group",
+   "url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48178_GUARANTY_TRUST_HOLDING_COMPANY_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+   "rev": 1291882129000.0,
+   "rev0": 1230868458000.0,
+   "pat": 605996433000.0,
+   "pat0": 688071895000.0,
+   "pbt": 879896811000.0,
+   "fx": 62444746000.0,
+   "oneoff": 87856169000.0,
+   "eq": 3452089770000.0,
+   "assets": 18374141170000.0,
+   "debt": 14841689000.0,
+   "cash": 5266759448000.0,
+   "notes": "Unaudited consolidated financial statements for the period ended 30 September 2026.",
+   "evidence": {
+    "revenue": {
+     "page": 53,
+     "line": "Total interest income 1,291,882,129 1,230,868,458 65,093 -"
+    },
+    "profit_after_tax": {
+     "page": 7,
+     "line": "Profit for the period 614,571,977 699,641,534 36,781,777 33,755,866"
+    },
+    "total_equity": {
+     "page": 6,
+     "line": "Total equity 3,482,955,567 3,411,379,958 579,170,860 972,219,782"
+    },
+    "total_assets": {
+     "page": 5,
+     "line": "Total assets 18,374,141,170 17,761,152,255 579,861,652 972,498,381"
+    },
+    "total_liabilities": {
+     "page": 5,
+     "line": "Total liabilities 14,891,185,603 14,349,772,297 690,792 278,599"
+    }
+   }
+  },
+  "filings": [
+   {
+    "title": "Notices of board meeting (bm) - notice",
+    "date": "2026-12-10"
+   },
+   {
+    "title": "Total voting rights",
+    "date": "2026-12-02"
+   },
+   {
+    "title": "Total voting rights",
+    "date": "2026-11-02"
+   },
+   {
+    "title": "Quarter 3 - financial statement for 2026",
+    "date": "2026-10-27"
+   }
+  ],
+  "as_of": "2027-01-01"
  }
 }

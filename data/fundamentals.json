@@ -1044,5 +1044,587 @@
     "sign": true
    }
   }
+ },
+ "https://doclib.ngxgroup.com/Financial_NewsDocs/DPRP_-_3RD_QUARTER_2026_UNAUDITED_FINANCIAL_STATEMENTS.pdf": {
+  "company": "Dangote Petroleum Refinery and Petrochemicals FZE",
+  "period_label": "9 Month ended 30 September 2026",
+  "period_end": "2026-09-30",
+  "months": 9,
+  "audited": false,
+  "basis": "company",
+  "unit": "thousands",
+  "industry": "other",
+  "revenue": 30738629798,
+  "revenue_prior": 14178108551,
+  "profit_before_tax": 6489747467,
+  "profit_before_tax_prior": -180804731,
+  "income_tax": 28784342,
+  "profit_after_tax": 6460963125,
+  "profit_after_tax_prior": -180804731,
+  "profit_owners": 6460963125,
+  "profit_owners_prior": -180804731,
+  "fx_gain_loss": null,
+  "one_off_items": null,
+  "eps": 53.78,
+  "eps_unit": "naira",
+  "total_assets": 31325672270,
+  "total_equity": 18339648924,
+  "total_liabilities": 12986023346,
+  "equity_owners": 18339648924,
+  "borrowings": 7994819760,
+  "cash": 8784946731,
+  "current_assets": 15315322631,
+  "current_liabilities": 6135968442,
+  "operating_cash_flow": 4279133832,
+  "interest_income": 158092554,
+  "interest_expense": null,
+  "net_interest_income": null,
+  "net_interest_income_prior": null,
+  "operating_income": null,
+  "operating_expenses": 307357738,
+  "loans_to_customers": null,
+  "customer_deposits": null,
+  "capital_adequacy_pct": null,
+  "npl_pct": null,
+  "dividend_per_share": null,
+  "dividend_unit": null,
+  "evidence": {
+   "revenue": {
+    "page": 5,
+    "line": "Revenue 6 22,476,859 9,193,988 8,567,328 3,629,227 30,738,629,798 14,178,108,551 11,603,687,519 5,539,200,453"
+   },
+   "profit_after_tax": {
+    "page": 5,
+    "line": "Profit/(loss) for the period 4,724,416 (117,247) 2,903,903 164,881 6,460,963,125 (180,804,731) 3,956,531,151 257,182,088"
+   },
+   "total_equity": {
+    "page": 6,
+    "line": "13,794,389 6,099,369 18,339,648,924 8,828,355,151"
+   },
+   "total_assets": {
+    "page": 6,
+    "line": "Total Assets 23,561,992 15,472,910 31,325,672,270 22,395,799,983"
+   },
+   "total_liabilities": {
+    "page": 6,
+    "line": "Total Liabilities 9,767,603 9,373,541 12,986,023,346 13,567,444,832"
+   }
+  },
+  "notes": "Turned profitable from prior period loss; issued new shares and completed a share split with restated prior-period EPS.",
+  "_model": "gemini-flash-latest",
+  "_title": "Unaudited financial statements for the period ended 30 september 2026",
+  "_date": "2026-12-01",
+  "_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/DPRP_-_3RD_QUARTER_2026_UNAUDITED_FINANCIAL_STATEMENTS.pdf",
+  "_sym": "DANGREF",
+  "_sha": "e4998515d6a25360",
+  "_has_text": true,
+  "_textcheck": {
+   "revenue": true,
+   "profit_after_tax": true,
+   "total_equity": true,
+   "total_assets": true,
+   "total_liabilities": true
+  },
+  "_evidence": {
+   "revenue": {
+    "page": 5,
+    "line": "Revenue 6 22,476,859 9,193,988 8,567,328 3,629,227 30,738,629,798 14,178,108,551 11,603,687,519 5,539,200,453",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "profit_after_tax": {
+    "page": 5,
+    "line": "Profit/(loss) for the period 4,724,416 (117,247) 2,903,903 164,881 6,460,963,125 (180,804,731) 3,956,531,151 257,182,088",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_equity": {
+    "page": 6,
+    "line": "13,794,389 6,099,369 18,339,648,924 8,828,355,151",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_assets": {
+    "page": 6,
+    "line": "Total Assets 23,561,992 15,472,910 31,325,672,270 22,395,799,983",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_liabilities": {
+    "page": 6,
+    "line": "Total Liabilities 9,767,603 9,373,541 12,986,023,346 13,567,444,832",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   }
+  }
+ },
+ "https://doclib.ngxgroup.com/Financial_NewsDocs/48326_MTN_NIGERIA_COMMUNICATIONS_PLC-MTN_NIGERIA_Q3_2026_EARNINGS_RELEASE_CORPORATE_ACTIONS_OCTOBER_2026.pdf": {
+  "company": "MTN Nigeria Communications Plc",
+  "period_label": "9 months ended 30 September 2026",
+  "period_end": "2026-09-30",
+  "months": 9,
+  "audited": false,
+  "basis": "group",
+  "unit": "millions",
+  "industry": "other",
+  "revenue": 4613323,
+  "revenue_prior": 3731003,
+  "profit_before_tax": 1795645,
+  "profit_before_tax_prior": 1126441,
+  "income_tax": 630471,
+  "profit_after_tax": 1165174,
+  "profit_after_tax_prior": 750185,
+  "profit_owners": 1165174,
+  "profit_owners_prior": 750185,
+  "fx_gain_loss": 80138,
+  "one_off_items": null,
+  "eps": 55.6,
+  "eps_unit": "naira",
+  "total_assets": 5974110,
+  "total_equity": 843907,
+  "total_liabilities": 5130203,
+  "equity_owners": 843907,
+  "borrowings": 333323,
+  "cash": 380992,
+  "current_assets": 1185328,
+  "current_liabilities": 2641598,
+  "operating_cash_flow": 2309663,
+  "interest_income": 82579,
+  "interest_expense": 359577,
+  "net_interest_income": -276998,
+  "net_interest_income_prior": -370921,
+  "operating_income": null,
+  "operating_expenses": 1988900,
+  "loans_to_customers": null,
+  "customer_deposits": null,
+  "capital_adequacy_pct": null,
+  "npl_pct": null,
+  "dividend_per_share": null,
+  "dividend_unit": null,
+  "evidence": {
+   "revenue": {
+    "page": 7,
+    "line": "Revenue 4,613,323 3,731,003 4,600,183 3,726,967"
+   },
+   "profit_after_tax": {
+    "page": 7,
+    "line": "Profit for the period 1,165,174 750,185 1,137,337 687,334"
+   },
+   "total_equity": {
+    "page": 8,
+    "line": "Total equity and liabilities 5,974,110 5,403,489 5,932,967 5,421,779"
+   },
+   "total_assets": {
+    "page": 8,
+    "line": "Total assets 5,974,110 5,403,489 5,932,967 5,421,779"
+   },
+   "total_liabilities": {
+    "page": 8,
+    "line": "Total liabilities 5,130,203 4,854,777 5,076,917 4,833,344"
+   }
+  },
+  "notes": "Strong top-line growth and disciplined cost management supported by a stronger naira resulted in significantly higher profitability and cash generation.",
+  "_model": "gemini-flash-lite-latest",
+  "_title": "Mtn nigeria q3 2026 earnings release",
+  "_date": "2026-10-30",
+  "_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48326_MTN_NIGERIA_COMMUNICATIONS_PLC-MTN_NIGERIA_Q3_2026_EARNINGS_RELEASE_CORPORATE_ACTIONS_OCTOBER_2026.pdf",
+  "_sym": "MTNN",
+  "_sha": "05036166032d4949",
+  "_has_text": true,
+  "_textcheck": {
+   "revenue": true,
+   "profit_after_tax": true,
+   "total_equity": true,
+   "total_assets": true,
+   "total_liabilities": true
+  },
+  "_evidence": {
+   "revenue": {
+    "page": 7,
+    "line": "Revenue 4,613,323 3,731,003 4,600,183 3,726,967",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "profit_after_tax": {
+    "page": 7,
+    "line": "Profit for the period 1,165,174 750,185 1,137,337 687,334",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_equity": {
+    "page": 8,
+    "line": "Total equity and liabilities 5,974,110 5,403,489 5,932,967 5,421,779",
+    "in_line": false,
+    "on_page": true,
+    "sign": null
+   },
+   "total_assets": {
+    "page": 8,
+    "line": "Total assets 5,974,110 5,403,489 5,932,967 5,421,779",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_liabilities": {
+    "page": 8,
+    "line": "Total liabilities 5,130,203 4,854,777 5,076,917 4,833,344",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   }
+  }
+ },
+ "https://doclib.ngxgroup.com/Financial_NewsDocs/48295_ZENITH_BANK_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf": {
+  "company": "Zenith Bank Plc",
+  "period_label": "9 months to 30 September 2026",
+  "period_end": "2026-09-30",
+  "months": 9,
+  "audited": false,
+  "basis": "group",
+  "unit": "millions",
+  "industry": "bank",
+  "revenue": 2865288,
+  "revenue_prior": 3371829,
+  "profit_before_tax": 928797,
+  "profit_before_tax_prior": 917412,
+  "income_tax": 252971,
+  "profit_after_tax": 675826,
+  "profit_after_tax_prior": 764204,
+  "profit_owners": 674140,
+  "profit_owners_prior": 763857,
+  "fx_gain_loss": 37217,
+  "one_off_items": 2634,
+  "eps": 16.41,
+  "eps_unit": "naira",
+  "total_assets": 34387321,
+  "total_equity": 5073128,
+  "total_liabilities": 29314193,
+  "equity_owners": 5067997,
+  "borrowings": 138475,
+  "cash": 4379726,
+  "current_assets": null,
+  "current_liabilities": null,
+  "operating_cash_flow": 857609,
+  "interest_income": 2617139,
+  "interest_expense": -688727,
+  "net_interest_income": 1928412,
+  "net_interest_income_prior": 1926719,
+  "operating_income": null,
+  "operating_expenses": 625611,
+  "loans_to_customers": 11636702,
+  "customer_deposits": 27114756,
+  "capital_adequacy_pct": null,
+  "npl_pct": null,
+  "dividend_per_share": null,
+  "dividend_unit": null,
+  "evidence": {
+   "revenue": {
+    "page": 4,
+    "line": "Gross earnings 965,001 2,865,288 3,371,829 4,192,003 773,674 2,310,005 2,813,143 3,408,890"
+   },
+   "profit_after_tax": {
+    "page": 4,
+    "line": "Profit after tax 244,719 675,826 764,204 1,040,546 159,923 467,350 579,071 813,083"
+   },
+   "total_equity": {
+    "page": 7,
+    "line": "Total shareholders' equity 5,073,128 4,730,086 4,924,206 3,781,304 3,540,315 3,700,883"
+   },
+   "total_assets": {
+    "page": 6,
+    "line": "Total assets 34,387,321 31,176,359 31,458,051 25,898,710 24,217,644 23,602,421"
+   },
+   "total_liabilities": {
+    "page": 6,
+    "line": "Total liabilities 29,314,193 26,446,273 26,533,845 22,117,406 20,677,329 19,901,538"
+   }
+  },
+  "notes": "During the period, the Group incorporated Zenith Bank Cote d'Ivoire and acquired 100% of Paramount Bank Kenya Limited, recognizing a bargain purchase gain of N2.634 billion.",
+  "_model": "gemini-flash-latest",
+  "_title": "Quarter 3 - financial statement for 2026",
+  "_date": "2026-10-30",
+  "_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48295_ZENITH_BANK_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+  "_sym": "ZENITHBANK",
+  "_sha": "0e7ec87ad01e5f31",
+  "_has_text": true,
+  "_textcheck": {
+   "revenue": true,
+   "profit_after_tax": true,
+   "total_equity": true,
+   "total_assets": true,
+   "total_liabilities": true
+  },
+  "_evidence": {
+   "revenue": {
+    "page": 4,
+    "line": "Gross earnings 965,001 2,865,288 3,371,829 4,192,003 773,674 2,310,005 2,813,143 3,408,890",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "profit_after_tax": {
+    "page": 4,
+    "line": "Profit after tax 244,719 675,826 764,204 1,040,546 159,923 467,350 579,071 813,083",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_equity": {
+    "page": 7,
+    "line": "Total shareholders' equity 5,073,128 4,730,086 4,924,206 3,781,304 3,540,315 3,700,883",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_assets": {
+    "page": 6,
+    "line": "Total assets 34,387,321 31,176,359 31,458,051 25,898,710 24,217,644 23,602,421",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_liabilities": {
+    "page": 6,
+    "line": "Total liabilities 29,314,193 26,446,273 26,533,845 22,117,406 20,677,329 19,901,538",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   }
+  }
+ },
+ "https://doclib.ngxgroup.com/Listings-site/corporate-disclosure-site/Documents/Access_Holdings_Plc_Six_Months_2026_Group_Unaudited_Results_Press_Release_.pdf": {
+  "company": "Access Holdings Plc",
+  "period_label": "Six Months Ended 30 June 2026",
+  "period_end": "2026-06-30",
+  "months": 6,
+  "audited": false,
+  "basis": "group",
+  "unit": "millions",
+  "industry": "bank",
+  "revenue": 2613882,
+  "revenue_prior": 2498986,
+  "profit_before_tax": 414132,
+  "profit_before_tax_prior": 320574,
+  "income_tax": null,
+  "profit_after_tax": 266717,
+  "profit_after_tax_prior": 215916,
+  "profit_owners": null,
+  "profit_owners_prior": null,
+  "fx_gain_loss": -37556,
+  "one_off_items": 27275,
+  "eps": null,
+  "eps_unit": null,
+  "total_assets": 55242728,
+  "total_equity": 4567967,
+  "total_liabilities": null,
+  "equity_owners": 4567967,
+  "borrowings": null,
+  "cash": null,
+  "current_assets": null,
+  "current_liabilities": null,
+  "operating_cash_flow": null,
+  "interest_income": 2147684,
+  "interest_expense": 1148098,
+  "net_interest_income": 999586,
+  "net_interest_income_prior": 984632,
+  "operating_income": 1389839,
+  "operating_expenses": 906702,
+  "loans_to_customers": 14133811,
+  "customer_deposits": 37306816,
+  "capital_adequacy_pct": null,
+  "npl_pct": null,
+  "dividend_per_share": null,
+  "dividend_unit": null,
+  "evidence": {
+   "revenue": {
+    "page": 5,
+    "line": "Gross Earnings 2,613,882 2,498,986 4.6%"
+   },
+   "profit_after_tax": {
+    "page": 5,
+    "line": "Profit for the period (PAT) 266,717 215,916 23.5%"
+   },
+   "total_equity": {
+    "page": 5,
+    "line": "Shareholders’ Funds 4,567,967 4,478,672 2.0%"
+   },
+   "total_assets": {
+    "page": 5,
+    "line": "Total Assets 55,242,728 51,708,953 6.8%"
+   },
+   "total_liabilities": {
+    "page": 5,
+    "line": null
+   }
+  },
+  "notes": "Report includes a significant net loss on fair value hedge of ₦148,360 million.",
+  "_model": "gemini-flash-lite-latest",
+  "_title": "Press release on six months 2026 group unaudited results",
+  "_date": "2026-11-02",
+  "_url": "https://doclib.ngxgroup.com/Listings-site/corporate-disclosure-site/Documents/Access_Holdings_Plc_Six_Months_2026_Group_Unaudited_Results_Press_Release_.pdf",
+  "_sym": "ACCESSCORP",
+  "_sha": "513983298505a2d6",
+  "_has_text": true,
+  "_textcheck": {
+   "revenue": true,
+   "profit_after_tax": true,
+   "total_equity": true,
+   "total_assets": true
+  },
+  "_evidence": {
+   "revenue": {
+    "page": 5,
+    "line": "Gross Earnings 2,613,882 2,498,986 4.6%",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "profit_after_tax": {
+    "page": 5,
+    "line": "Profit for the period (PAT) 266,717 215,916 23.5%",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_equity": {
+    "page": 5,
+    "line": "Shareholders’ Funds 4,567,967 4,478,672 2.0%",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_assets": {
+    "page": 5,
+    "line": "Total Assets 55,242,728 51,708,953 6.8%",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   }
+  }
+ },
+ "https://doclib.ngxgroup.com/Financial_NewsDocs/48178_GUARANTY_TRUST_HOLDING_COMPANY_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf": {
+  "company": "Guaranty Trust Holding Company Plc.",
+  "period_label": "Period ended 30 September 2026",
+  "period_end": "2026-09-30",
+  "months": 9,
+  "audited": false,
+  "basis": "group",
+  "unit": "thousands",
+  "industry": "bank",
+  "revenue": 1291882129,
+  "revenue_prior": 1230868458,
+  "profit_before_tax": 879896811,
+  "profit_before_tax_prior": 900804268,
+  "income_tax": 265324834,
+  "profit_after_tax": 614571977,
+  "profit_after_tax_prior": 699641534,
+  "profit_owners": 605996433,
+  "profit_owners_prior": 688071895,
+  "fx_gain_loss": 62444746,
+  "one_off_items": 87856169,
+  "eps": 16.58,
+  "eps_unit": "naira",
+  "total_assets": 18374141170,
+  "total_equity": 3482955567,
+  "total_liabilities": 14891185603,
+  "equity_owners": 3452089770,
+  "borrowings": 14841689,
+  "cash": 5266759448,
+  "current_assets": null,
+  "current_liabilities": null,
+  "operating_cash_flow": 964610567,
+  "interest_income": 1291882129,
+  "interest_expense": 355998872,
+  "net_interest_income": 935883257,
+  "net_interest_income_prior": 952140480,
+  "operating_income": null,
+  "operating_expenses": 399818534,
+  "loans_to_customers": 3004416934,
+  "customer_deposits": 13726788078,
+  "capital_adequacy_pct": null,
+  "npl_pct": null,
+  "dividend_per_share": null,
+  "dividend_unit": null,
+  "evidence": {
+   "revenue": {
+    "page": 53,
+    "line": "Total interest income 1,291,882,129 1,230,868,458 65,093 -"
+   },
+   "profit_after_tax": {
+    "page": 7,
+    "line": "Profit for the period 614,571,977 699,641,534 36,781,777 33,755,866"
+   },
+   "total_equity": {
+    "page": 6,
+    "line": "Total equity 3,482,955,567 3,411,379,958 579,170,860 972,219,782"
+   },
+   "total_assets": {
+    "page": 5,
+    "line": "Total assets 18,374,141,170 17,761,152,255 579,861,652 972,498,381"
+   },
+   "total_liabilities": {
+    "page": 5,
+    "line": "Total liabilities 14,891,185,603 14,349,772,297 690,792 278,599"
+   }
+  },
+  "notes": "Unaudited consolidated financial statements for the period ended 30 September 2026.",
+  "_model": "gemini-flash-lite-latest",
+  "_title": "Quarter 3 - financial statement for 2026",
+  "_date": "2026-10-27",
+  "_url": "https://doclib.ngxgroup.com/Financial_NewsDocs/48178_GUARANTY_TRUST_HOLDING_COMPANY_PLC-_QUARTER_3_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_OCTOBER_2026.pdf",
+  "_sym": "GTCO",
+  "_sha": "cccefa41e82cf557",
+  "_has_text": true,
+  "_textcheck": {
+   "revenue": true,
+   "profit_after_tax": true,
+   "total_equity": true,
+   "total_assets": true,
+   "total_liabilities": true
+  },
+  "_evidence": {
+   "revenue": {
+    "page": 53,
+    "line": "Total interest income 1,291,882,129 1,230,868,458 65,093 -",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "profit_after_tax": {
+    "page": 7,
+    "line": "Profit for the period 614,571,977 699,641,534 36,781,777 33,755,866",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_equity": {
+    "page": 6,
+    "line": "Total equity 3,482,955,567 3,411,379,958 579,170,860 972,219,782",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_assets": {
+    "page": 5,
+    "line": "Total assets 18,374,141,170 17,761,152,255 579,861,652 972,498,381",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   },
+   "total_liabilities": {
+    "page": 5,
+    "line": "Total liabilities 14,891,185,603 14,349,772,297 690,792 278,599",
+    "in_line": true,
+    "on_page": true,
+    "sign": true
+   }
+  }
  }
 }
